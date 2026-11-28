@@ -405,3 +405,21 @@ http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
 #EXTINF:0 group-title="IPTVPLAY",IPTVPLAY МультСказки HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3920.m3u8
 
+# ANTENNA
+
+#EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" tvg-id="multfilmy",Мультфильмы
+https://cdn.rostelekom-cdn.sbs/live/-r4tCWVkzXrXLvfm.m3u8
+
+#EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" tvg-id="detskoe",Детское кино
+https://cdn.rostelekom-cdn.sbs/live/6mP3MMInozvddVyn.m3u8
+
+#EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" tvg-id="skazki",Сказки
+https://cdn.rostelekom-cdn.sbs/live/us9v4q142PZGCnxk.m3u8
+
+# КАДР
+
+#EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" tvg-id="kadr-mult",Мульт
+https://cdn.rostelekom-cdn.sbs/live/dlN9b_zc19rseebl.m3u8
+
+#EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" tvg-id="kadr-malyshi",Малыши
+https://cdn.rostelekom-cdn.sbs/live/josLlRgte3-zuymS.m3u8
