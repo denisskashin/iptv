@@ -96,6 +96,8 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/2186/index.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus4-brest.png" tvg-id="belarus4-brest",Беларусь 4 (Брест)
 
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/32165/index.m3u8
+
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/rtr-belarus.png" tvg-id="rtr-belarus",РТР-Беларусь
 
 # Международные версии
@@ -604,7 +606,11 @@ https://cloud-seym.ru/hls/seym_480.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/sibir24.png" tvg-id="sibir24",Сибирь 24
 
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/16000/index.m3u8
+
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/simfer24.png" tvg-id="simfer24",Симферополь 24
+
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/15430/index.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/soltv.png" tvg-id="soltv",Соль ТВ
 
@@ -832,3 +838,45 @@ http://s2.00x00.es/10672/index.m3u8?token=0C0BB8C458E3
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-11-30 17:42:38  (18 URLs in 18 channel group(s))
+# ───────────────────────────────────────────────────
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YFVK1ZRX/In-Shot-20260203-131454759.png" group-title="test", EVENTOS TICKET 1 (Señal Lite)
+http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259686
+#EXTINF:0 type="stream" group-title="test" logo="", WOOHOO SURF
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
+#EXTINF:0 type="stream" group-title="test" logo="", SBT RJ (ALT 2)
+http://iptv.vivatele.com:80/live/viva_padrao/viva2384/2.m3u8
+#EXTINF:-1 tvg-logo="https://sesctv.org.br/wp-content/uploads/2018/06/SESCTV-ICON.png" group-title="test", Sesc TV (São Paulo/SP)
+https://psix79kagi.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/s1/playlist-1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Zp6N2cfs/In-Shot-20260203-131459472.png" group-title="test", EVENTOS TICKET 2 (Señal Lite)
+http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259689
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bRsxx5Ws/In-Shot-20260213-225859914.png" group-title="test", EVENTOS TICKET 3 (Señal Lite)
+http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259692
+#EXTINF:0 tvg-rec="0" group-title="test",BTV Comedy BG
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/32306/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",BTV Cinema BG
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/32305/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",#dabeiTV HD DE
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/31279/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="test",HOT Cinema 4 HD IL
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/2356/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="test",HOT Zone HD IL
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/2360/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",HOT Cinema 2 HD IL
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/12215/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",HOT Cinema 3 HD IL
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/12220/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",Caza y Pesca HD ES
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/7346/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",Disney Channel HD CA
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/6490/index.m3u8
+#EXTINF:0 tvg-rec="0" group-title="test",BabyFirst TV HD US
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/30012/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="test",NR1 Turk HD TR
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/2267/index.m3u8
+#EXTINF:0 tvg-rec="3" group-title="test",Dunyo Bo'ylab UZ
+http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/2241/index.m3u8

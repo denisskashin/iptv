@@ -631,7 +631,6 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/32219/index.m3u8
 #EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-catastrophe.png" tvg-id="bcu-catastrophe",Catastrophe
 
 
-http://s2.00x00.es/10343/index.m3u8?token=0C0BB8C458E3
 #http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/11028/index.m3u8
 
 #EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-charm.png" tvg-id="bcu-charm",Charm
@@ -713,7 +712,6 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/32221/index.m3u8
 
 
 http://s2.00x00.es/10116/index.m3u8?token=0C0BB8C458E3
-#http://s2.00x00.es/10338/index.m3u8?token=0C0BB8C458E3
 #http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/202/index.m3u8
 #http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/11039/index.m3u8
 
@@ -822,7 +820,6 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/11026/index.m3u8
 #EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-cinemaplus.png" tvg-id="bcu-cinemaplus",Cinema+ HDR
 
 
-http://s2.00x00.es/10342/index.m3u8?token=0C0BB8C458E3
 #http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/11030/index.m3u8
 
 #EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-family-hdr.png" tvg-id="bcu-family-hdr",Family HDR
@@ -1286,10 +1283,8 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/19293/index.m3u8
 #EXTINF:0 group-title="KBC" tvg-logo="https://iptvx.one/picons/war.png" tvg-id="war",WAR
 
 #EXTINF:0 group-title="KBC" tvg-logo="https://iptvx.one/picons/anime.png" tvg-id="anime",Аниме
-https://cdn.rostelekom-cdn.sbs/live/YqX-FM8rUvwU2VlQ.m3u8
 
 #EXTINF:0 group-title="KBC" tvg-logo="https://iptvx.one/picons/vov.png" tvg-id="vov",В.О.В.
-https://cdn.rostelekom-cdn.sbs/live/oRkeL0SqJ1e9SL2a.m3u8
 
 #EXTINF:0 group-title="KBC" tvg-logo="https://iptvx.one/picons/western.png" tvg-id="western",Вестерн
 
@@ -2268,6 +2263,8 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/19398/index.m3u8
 
 #EXTINF:0 group-title="TVPlay" tvg-logo="https://iptvx.one/picons/tvplay-velikayaotechestvennaya.png" tvg-id="tvplay-velikayaotechestvennaya",Великая Отечественная
 
+https://live.antenna-tv.com/vov/index.m3u8
+
 #EXTINF:0 group-title="TVPlay" tvg-logo="https://iptvx.one/picons/tvplay-vysotskiy.png" tvg-id="tvplay-vysotskiy",Высоцкий
 
 #EXTINF:0 group-title="TVPlay" tvg-logo="https://iptvx.one/picons/tvplay-garrypotter.png" tvg-id="tvplay-garrypotter",Гарри Поттер
@@ -2816,317 +2813,234 @@ http://s2.00x00.es/10230/index.m3u8?token=0C0BB8C458E3
 # ANTENNA
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" tvg-id="antenna-anime",Аниме
-https://cdn.rostelekom-cdn.sbs/live/YqX-FM8rUvwU2VlQ.m3u8
 #https://live.antenna-tv.com/anime/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" tvg-id="antenna-vov",В.О.В.
-https://cdn.rostelekom-cdn.sbs/live/oRkeL0SqJ1e9SL2a.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png" tvg-id="kinohit",Кинохит
-https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fantastika/picon.png" tvg-id="fantastika",Фантастика
-https://cdn.rostelekom-cdn.sbs/live/Xrwk9jYYFhkdyZ-b.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/premiera/picon.png" tvg-id="premiera",Премьера
-https://cdn.rostelekom-cdn.sbs/live/blgXzlniUkYlfwlQ.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/triller/picon.png" tvg-id="triller",Триллер
-https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" tvg-id="kriminal",Криминальная Россия
-https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" tvg-id="komedii",Комедии
-https://cdn.rostelekom-cdn.sbs/live/fulUev5UY2h8pgZ4.m3u8
 #https://live.antenna-tv.com/komedii/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" tvg-id="boeviki",Боевики
-https://cdn.rostelekom-cdn.sbs/live/CMKKP68lAWh5vJ0k.m3u8
 #https://live.antenna-tv.com/boeviki/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" tvg-id="uzhasy",Ужасы
-https://cdn.rostelekom-cdn.sbs/live/vNLXm8BQ5Lq4qcg3.m3u8
 #https://live.antenna-tv.com/uzhasy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" tvg-id="melodramy",Мелодрамы
-https://cdn.rostelekom-cdn.sbs/live/JEemcShZ_L4YPU28.m3u8
 #https://live.antenna-tv.com/melodramy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" tvg-id="voennye",Военные
-https://cdn.rostelekom-cdn.sbs/live/sdJrputVIdMnllYB.m3u8
 #https://live.antenna-tv.com/voennye/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" tvg-id="detektivy",Детективы
-https://cdn.rostelekom-cdn.sbs/live/ZnV9HiwF6L66cE0z.m3u8
 #https://live.antenna-tv.com/detektivy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" tvg-id="priklyucheniya",Приключения
-https://cdn.rostelekom-cdn.sbs/live/RhrC3m8SabgHdSo4.m3u8
 #https://live.antenna-tv.com/priklyucheniya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" tvg-id="fentezi",Фэнтези
-https://cdn.rostelekom-cdn.sbs/live/Yngjiy8_8j-8LHOM.m3u8
 #https://live.antenna-tv.com/fentezi/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" tvg-id="dlya-semi",Для всей семьи
-https://cdn.rostelekom-cdn.sbs/live/dDWgD8OT2gT5bNFd.m3u8
 #https://live.antenna-tv.com/dlya-semi/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" tvg-id="vesterny",Вестерны
-https://cdn.rostelekom-cdn.sbs/live/WfHMrT0ALgT-ODew.m3u8
 #https://live.antenna-tv.com/vesterny/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" tvg-id="istoriya",История
-https://cdn.rostelekom-cdn.sbs/live/vHPXc8aYGAWd33yP.m3u8
 #https://live.antenna-tv.com/istoriya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" tvg-id="myuzikly",Мюзиклы
-https://cdn.rostelekom-cdn.sbs/live/eyFP6Y3sdY_TJNlY.m3u8
 #https://live.antenna-tv.com/myuzikly/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/biografii/picon.png" tvg-id="biografii",Биографии
-https://cdn.rostelekom-cdn.sbs/live/FKojTUxCF4_hR3PL.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" tvg-id="sovetskie-komedii",Советские комедии
-https://cdn.rostelekom-cdn.sbs/live/domc4vNAQiOkVADH.m3u8
 #https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sport-kino/picon.png" tvg-id="sport-kino",Спорт-кино
-https://cdn.rostelekom-cdn.sbs/live/Ixu35orzmA1Xqybn.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" tvg-id="rossiyskoe",Российское кино
-https://cdn.rostelekom-cdn.sbs/live/LZfshuxUjPBZRNC7.m3u8
 #https://live.antenna-tv.com/rossiyskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dokumentalnoe/picon.png" tvg-id="dokumentalnoe",Документальное
-https://cdn.rostelekom-cdn.sbs/live/Tr_EoAp_INAeKUpI.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" tvg-id="kriminal-film",Криминал
-https://cdn.rostelekom-cdn.sbs/live/CblY04LUmjiCVTUU.m3u8
 #https://live.antenna-tv.com/kriminal-film/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" tvg-id="sovetskoe",Советское кино
-https://cdn.rostelekom-cdn.sbs/live/WpPgqMhlr3kbcAGQ.m3u8
 #https://live.antenna-tv.com/sovetskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" tvg-id="kitay",Китай и Гонконг
-https://cdn.rostelekom-cdn.sbs/live/-059wHY_1WOt23Hz.m3u8
 #https://live.antenna-tv.com/kitay/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" tvg-id="yaponskoe",Японское кино
-https://cdn.rostelekom-cdn.sbs/live/8UizFF0QDAC0bKDj.m3u8
 #https://live.antenna-tv.com/yaponskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" tvg-id="koreyskoe",Корейское кино
-https://cdn.rostelekom-cdn.sbs/live/WyBTFKR2TZ1S6hHu.m3u8
 #https://live.antenna-tv.com/koreyskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" tvg-id="indiyskoe",Индийское кино
-https://cdn.rostelekom-cdn.sbs/live/Q_s6CWr1JxeynUMQ.m3u8
 #https://live.antenna-tv.com/indiyskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" tvg-id="aziatskie-uzhasy",Азиатские ужасы
-https://cdn.rostelekom-cdn.sbs/live/OujBUSyaDMvp75iX.m3u8
 #https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/francuzskoe/picon.png" tvg-id="francuzskoe",Французское кино
-https://cdn.rostelekom-cdn.sbs/live/Gh2HD_A2PHn8jAMs.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" tvg-id="skandinavskoe",Скандинавское кино
-https://cdn.rostelekom-cdn.sbs/live/GtghG7VnSzM7V7Z9.m3u8
 #https://live.antenna-tv.com/skandinavskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" tvg-id="novinki",Новинки
-https://cdn.rostelekom-cdn.sbs/live/ekBH31eCvkWqd2xB.m3u8
 #https://live.antenna-tv.com/novinki/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" tvg-id="krimkom",Криминальные комедии
-https://cdn.rostelekom-cdn.sbs/live/dipArnHaeCKd8TPZ.m3u8
 #https://live.antenna-tv.com/krimkom/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" tvg-id="80s",Кино 80-х
-https://cdn.rostelekom-cdn.sbs/live/2VUsBXNQtNI-d8c-.m3u8
 #https://live.antenna-tv.com/80s/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/britanskoe/picon.png" tvg-id="britanskoe",Британское кино
-https://cdn.rostelekom-cdn.sbs/live/w1agkYAcQmP_enK_.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" tvg-id="2000s",Кино 2000-х
-https://cdn.rostelekom-cdn.sbs/live/QSvoOrAv3KLqD8GU.m3u8
 #https://live.antenna-tv.com/2000s/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" tvg-id="nemeckoe",Немецкое кино
-https://cdn.rostelekom-cdn.sbs/live/s9iV0d-Vf9d6e9iB.m3u8
 #https://live.antenna-tv.com/nemeckoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/90s/picon.png" tvg-id="90s",Кино 90-х
-https://cdn.rostelekom-cdn.sbs/live/S7L0x8e8cObLi0yc.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" tvg-id="retro-kino",Ретро
-https://cdn.rostelekom-cdn.sbs/live/WLKr_7gbwKP3t_7j.m3u8
 #https://live.antenna-tv.com/retro-kino/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ispanskoe/picon.png" tvg-id="ispanskoe",Испания и Латинская Америка
-https://cdn.rostelekom-cdn.sbs/live/MDYpq8LO8H9SSnOd.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" tvg-id="romkom",Романтические комедии
-https://cdn.rostelekom-cdn.sbs/live/SUeT4Qb4B7M7f7V6.m3u8
 #https://live.antenna-tv.com/romkom/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" tvg-id="komedii-uzhasov",Комедии ужасов
-https://cdn.rostelekom-cdn.sbs/live/j1kN3vNrmxTqrEe-.m3u8
 #https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/italyanskoe/picon.png" tvg-id="italyanskoe",Итальянское кино
-https://cdn.rostelekom-cdn.sbs/live/SZ7C4SIGO9F5aenh.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" tvg-id="mafiya",Мафия и гангстеры
-https://cdn.rostelekom-cdn.sbs/live/FMTy8anzIGArGEwN.m3u8
 #https://live.antenna-tv.com/mafiya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" tvg-id="mistika",Мистика
-https://cdn.rostelekom-cdn.sbs/live/WS2PIRGjmMZ9Vr0j.m3u8
 #https://live.antenna-tv.com/mistika/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" tvg-id="monstry",Монстры и зомби
-https://cdn.rostelekom-cdn.sbs/live/pBn8BBA05KpFPT94.m3u8
 #https://live.antenna-tv.com/monstry/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" tvg-id="vyzhivanie",Выживание
-https://cdn.rostelekom-cdn.sbs/live/xZPglW7GH2fhGRDo.m3u8
 #https://live.antenna-tv.com/vyzhivanie/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" tvg-id="supergeroi",Супергерои
-https://cdn.rostelekom-cdn.sbs/live/-CUgiaZxbAk2eMY6.m3u8
 #https://live.antenna-tv.com/supergeroi/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" tvg-id="top-rating",Высокий рейтинг
-https://cdn.rostelekom-cdn.sbs/live/DXtnYCS6ncFUaeTa.m3u8
 #https://live.antenna-tv.com/top-rating/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" tvg-id="noir",Нуар
-https://cdn.rostelekom-cdn.sbs/live/0dbJO3wR2aIuo8jv.m3u8
 #https://live.antenna-tv.com/noir/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" tvg-id="katastrofy",Фильмы-катастрофы
-https://cdn.rostelekom-cdn.sbs/live/wV5PrWCmXS3Z0390.m3u8
 #https://live.antenna-tv.com/katastrofy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" tvg-id="shpionskoe",Шпионское кино
-https://cdn.rostelekom-cdn.sbs/live/_YtXN3-Jku7jxc7I.m3u8
 #https://live.antenna-tv.com/shpionskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" tvg-id="ogrableniya",Ограбления
-https://cdn.rostelekom-cdn.sbs/live/jkO6eZS4UKe4QdGc.m3u8
 #https://live.antenna-tv.com/ogrableniya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" tvg-id="tyurma",Тюрьма и побег
-https://cdn.rostelekom-cdn.sbs/live/ZKrUG_fPBNKzZflp.m3u8
 #https://live.antenna-tv.com/tyurma/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" tvg-id="semeynye-komedii",Семейные комедии
-https://cdn.rostelekom-cdn.sbs/live/T8OKfQwINewbGqRU.m3u8
 #https://live.antenna-tv.com/semeynye-komedii/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki-90s/picon.png" tvg-id="boeviki-90s",Боевики 90-х
-https://cdn.rostelekom-cdn.sbs/live/JyVbI3qjxjOmH3Hx.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" tvg-id="kosmos",Космос и будущее
-https://cdn.rostelekom-cdn.sbs/live/azmF52GgMUXXWtCe.m3u8
 #https://live.antenna-tv.com/kosmos/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" tvg-id="boevye-iskusstva",Боевые искусства
-https://cdn.rostelekom-cdn.sbs/live/CrcxkQfy9VYVDojF.m3u8
 #https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" tvg-id="novogodnee",Новогоднее кино
-https://cdn.rostelekom-cdn.sbs/live/yuQ8pNzm2sdXqcw-.m3u8
 #https://live.antenna-tv.com/novogodnee/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" tvg-id="psy-trillery",Психологические триллеры
-https://cdn.rostelekom-cdn.sbs/live/Lk2hIPauD5eKfXeO.m3u8
 #https://live.antenna-tv.com/psy-trillery/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" tvg-id="podrostki",Подростковое кино
-https://cdn.rostelekom-cdn.sbs/live/3_8dB72wVD2pM0Vs.m3u8
 #https://live.antenna-tv.com/podrostki/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" tvg-id="russkie-komedii",Российские комедии
-https://cdn.rostelekom-cdn.sbs/live/7iXHaVQsyyJhr9-G.m3u8
 #https://live.antenna-tv.com/russkie-komedii/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" tvg-id="zhenskoe",Женское кино
-https://cdn.rostelekom-cdn.sbs/live/8hUqzAFgTPxzOUkp.m3u8
 #https://live.antenna-tv.com/zhenskoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" tvg-id="pro-zhivotnyh",Про животных
-https://cdn.rostelekom-cdn.sbs/live/vSMGN-JbHZyBG2wN.m3u8
 #https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" tvg-id="gollivud-klassika",Голливудская классика
-https://cdn.rostelekom-cdn.sbs/live/LJDBtZavTq8dS7k1.m3u8
 #https://live.antenna-tv.com/gollivud-klassika/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" tvg-id="vostochnaya-evropa",Восточная Европа
-https://cdn.rostelekom-cdn.sbs/live/kR1RNwXvfnHbMGYu.m3u8
 #https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" tvg-id="kanada-avstraliya",Канада и Австралия
-https://cdn.rostelekom-cdn.sbs/live/K0Mk0PuEAMtXfy4A.m3u8
 #https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" tvg-id="70s",Кино 70-х
-https://cdn.rostelekom-cdn.sbs/live/tAZfknkEExk-URjh.m3u8
 #https://live.antenna-tv.com/70s/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" tvg-id="komedii-boeviki",Комедийные боевики
-https://cdn.rostelekom-cdn.sbs/live/eqRusWOAUBB1_NWm.m3u8
 #https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2010s/picon.png" tvg-id="2010s",Кино 2010-х
-https://cdn.rostelekom-cdn.sbs/live/q9npqitmjNPJaEup.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" tvg-id="ekranizacii",Экранизации
-https://cdn.rostelekom-cdn.sbs/live/RKRtUzNTeLbBIDK0.m3u8
 #https://live.antenna-tv.com/ekranizacii/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" tvg-id="epos",Эпосы и легенды
-https://cdn.rostelekom-cdn.sbs/live/edHuPooVHrTMBQ1H.m3u8
 #https://live.antenna-tv.com/epos/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" tvg-id="realnye-sobytiya",По реальным событиям
-https://cdn.rostelekom-cdn.sbs/live/SIz08uzDlMjJPedV.m3u8
 #https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" tvg-id="sovetskie-detektivy",Советские детективы
-https://cdn.rostelekom-cdn.sbs/live/Mu1sKSmeLWTlhHgh.m3u8
 #https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" tvg-id="aziatskie-boeviki",Азиатские боевики
-https://cdn.rostelekom-cdn.sbs/live/58lpE2GiC6ZWM3yy.m3u8
 #https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" tvg-id="retro-fantastika",Ретро-фантастика
-https://cdn.rostelekom-cdn.sbs/live/LGIMx9sPoTKpr9zm.m3u8
 #https://live.antenna-tv.com/retro-fantastika/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" tvg-id="tureckoe",Турецкое кино
-https://cdn.rostelekom-cdn.sbs/live/LYP3Mho9L9ISMRvB.m3u8
 #https://live.antenna-tv.com/tureckoe/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sudebnye/picon.png" tvg-id="sudebnye",Судебные драмы
-https://cdn.rostelekom-cdn.sbs/live/LyCIeCz19_iLBSSk.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" tvg-id="amoral",Аморал
-https://cdn.rostelekom-cdn.sbs/live/ZFmUHaOqAYWPX2hX.m3u8
 #https://live.antenna-tv.com/amoral/index.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/road-movie/picon.png" tvg-id="road-movie",Роуд-муви
-https://cdn.rostelekom-cdn.sbs/live/jazkWsPIL4G4UxpF.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-melodramy/picon.png" tvg-id="russkie-melodramy",Русские мелодрамы
-https://cdn.rostelekom-cdn.sbs/live/6Zk_Joeb-oC-kIJG.m3u8
 
 #EXTINF:0 group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png",Великая Отечественная
 https://live.antenna-tv.com/vov/index.m3u8
@@ -3134,112 +3048,84 @@ https://live.antenna-tv.com/vov/index.m3u8
 # КАДР
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" tvg-id="kadr-triller",Триллер
-https://cdn.rostelekom-cdn.sbs/live/zPWW-tJa4ZswhxBB.m3u8
 #https://live.antenna-tv.com/kadr-triller/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" tvg-id="kadr-melodrama",Мелодрама
-https://cdn.rostelekom-cdn.sbs/live/U_txZyiVkcKvOZf0.m3u8
 #https://live.antenna-tv.com/kadr-melodrama/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" tvg-id="kadr-kino",Кино
-https://cdn.rostelekom-cdn.sbs/live/MXeF9XHjcpR-b1NV.m3u8
 #https://live.antenna-tv.com/kadr-kino/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" tvg-id="kadr-hity",Хиты
-https://cdn.rostelekom-cdn.sbs/live/XEbEJPmDzFb-Y_wb.m3u8
 #https://live.antenna-tv.com/kadr-hity/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" tvg-id="kadr-detektiv",Детектив
-https://cdn.rostelekom-cdn.sbs/live/r7JoSXLI8TOQ6Bb7.m3u8
 #https://live.antenna-tv.com/kadr-detektiv/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" tvg-id="kadr-boevik",Боевик
-https://cdn.rostelekom-cdn.sbs/live/g-AGw2EP4OvsbEou.m3u8
 #https://live.antenna-tv.com/kadr-boevik/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" tvg-id="kadr-uzhasy",Ужасы
-https://cdn.rostelekom-cdn.sbs/live/bIEbmHHBLl-T1ZqE.m3u8
 #https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" tvg-id="kadr-semya",Семья
-https://cdn.rostelekom-cdn.sbs/live/HyZZmNF3BeFwF6D1.m3u8
 #https://live.antenna-tv.com/kadr-semya/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" tvg-id="kadr-voennoe",Военное
-https://cdn.rostelekom-cdn.sbs/live/R8occPdE7CEEjtkk.m3u8
 #https://live.antenna-tv.com/kadr-voennoe/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nuar/picon.png" tvg-id="kadr-nuar",Нуар
-https://cdn.rostelekom-cdn.sbs/live/y3RP4IEqqJ6qWnFT.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" tvg-id="kadr-arthaus",Артхаус
-https://cdn.rostelekom-cdn.sbs/live/UeRhPdXlAB7OM36F.m3u8
 #https://live.antenna-tv.com/kadr-arthaus/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" tvg-id="kadr-novinki",Новинки
-https://cdn.rostelekom-cdn.sbs/live/2FiHZSrR7-ZBhbXY.m3u8
 #https://live.antenna-tv.com/kadr-novinki/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" tvg-id="kadr-rodnoe",Родное
-https://cdn.rostelekom-cdn.sbs/live/gzTbuM_MKizPhfcY.m3u8
 #https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" tvg-id="kadr-dok",Док
-https://cdn.rostelekom-cdn.sbs/live/OtK5b_57Vk63gtD0.m3u8
 #https://live.antenna-tv.com/kadr-dok/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" tvg-id="kadr-bollivud",Болливуд
-https://cdn.rostelekom-cdn.sbs/live/nAjzY9oU_iaK0f-O.m3u8
 #https://live.antenna-tv.com/kadr-bollivud/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" tvg-id="kadr-sovetskoe",Советское
-https://cdn.rostelekom-cdn.sbs/live/ZJtWrG_0YpWHEuHL.m3u8
 #https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-drama/picon.png" tvg-id="kadr-drama",Драма
-https://cdn.rostelekom-cdn.sbs/live/9t3fFqQURjfkH1gY.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" tvg-id="kadr-fantastika",Фантастика
-https://cdn.rostelekom-cdn.sbs/live/QtqfbskitISRp7bq.m3u8
 #https://live.antenna-tv.com/kadr-fantastika/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" tvg-id="kadr-priklyucheniya",Приключения
-https://cdn.rostelekom-cdn.sbs/live/a4nhRo601Xc9LTio.m3u8
 #https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" tvg-id="kadr-kult",Культ
-https://cdn.rostelekom-cdn.sbs/live/XJE3BoDscreUSPxe.m3u8
 #https://live.antenna-tv.com/kadr-kult/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" tvg-id="kadr-turciya",Турция
-https://cdn.rostelekom-cdn.sbs/live/m3IieUUvE3aW-r-H.m3u8
 #https://live.antenna-tv.com/kadr-turciya/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" tvg-id="kadr-anime",Аниме
-https://cdn.rostelekom-cdn.sbs/live/ZcHe7l63n90R1azw.m3u8
 #https://live.antenna-tv.com/kadr-anime/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" tvg-id="kadr-komediya",Комедия
-https://cdn.rostelekom-cdn.sbs/live/ngm5wF1ZWgcXuNwH.m3u8
 #https://live.antenna-tv.com/kadr-komediya/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" tvg-id="kadr-priroda",Природа
-https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
 #https://live.antenna-tv.com/kadr-priroda/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-evropa/picon.png" tvg-id="kadr-evropa",Европа
-https://cdn.rostelekom-cdn.sbs/live/RR18vArL3yKRi_vC.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" tvg-id="kadr-istoriya",История
-https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
 #https://live.antenna-tv.com/kadr-istoriya/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" tvg-id="kadr-nauka",КАДР Наука
-https://cdn.rostelekom-cdn.sbs/live/rCOSD0VJIkdUJ4nT.m3u8
 #https://live.antenna-tv.com/kadr-nauka/index.m3u8
 
 #EXTINF:0 group-title="КАДР" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" tvg-id="kadr-mir",Мир
-https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
 #https://live.antenna-tv.com/kadr-mir/index.m3u8
 
 
@@ -3299,3 +3185,4 @@ http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/19411/index.m3u8
 
 #EXTINF:0 group-title="MyTV",MyTV HIT
 http://4fd1d5d2.akadatel.com/iptv/KEQQ56VBDHSEE2/19410/index.m3u8
+
