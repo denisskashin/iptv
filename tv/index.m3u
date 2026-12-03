@@ -3,6 +3,7 @@
 # Беларусь
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/8kanal-ru.png" tvg-id="8kanal-ru",8 канал Беларусь
+http://217.113.25.19:6333/play/a017/index.m3u8
 
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus1hd.png" tvg-id="belarus1",Беларусь 1
@@ -34,6 +35,7 @@ https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318
 
 
 http://ru1.plist.link:3355/FGfpnUmovVu0726/index.m3u8?token=wc1xU1wizX7dGAprm2rsvrzSbtf9q_FXL033CP_eZIjD6GIt2VvBihebKijzT-NB.tg6457680141
+http://138.201.201.47//playlist.php?id=belsattv
 
 #EXTINF:0 group-title="Беларусь",Варяг
 https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
@@ -89,6 +91,7 @@ http://86.57.147.236/HLS/ctvby/playlist.m3u8
 
 
 http://03eed059.ottolok.net/iptv/8APCR5PZS8WVK4/14035/index.m3u8
+http://217.113.25.19:6333/play/a03p/index.m3u8
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/pervy-kanal-eu.png" tvg-id="pervy-kanal-eu",Первый канал Европа
 
@@ -152,6 +155,7 @@ http://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1.m3u8
 
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/mir24.png" tvg-id="mir-24",Мир 24
+http://217.113.25.19:6333/play/a023/index.m3u8
 
 
 
@@ -159,10 +163,12 @@ http://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1.m3u8
 
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/ntv-pravo.png" tvg-id="ntv-pravo",НТВ Право
+http://217.113.25.19:6333/play/a03n/index.m3u8
 
 
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rbk.png" tvg-id="rbk",РБК
+http://217.113.25.19:6333/play/a00k/index.m3u8
 
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rossia-24.png" tvg-id="rossia-24",Россия 24
@@ -545,6 +551,7 @@ https://venera.movify.tv/Pro100tvRu/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/zvezda.png" tvg-id="zvezda",Звезда
+http://217.113.25.19:6333/play/a046/index.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/zvezda-plus.png" tvg-id="zvezda-plus",Звезда Плюс
@@ -554,6 +561,7 @@ https://venera.movify.tv/Pro100tvRu/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/ntv.png" tvg-id="ntv",НТВ
+http://217.113.25.19:6333/play/a045/index.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/otr.png" tvg-id="otr",ОТР
@@ -599,6 +607,7 @@ http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m
 
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/sarafan.png" tvg-id="sarafan",Сарафан
+http://217.113.25.19:6333/play/a03c/index.m3u8
 
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvoetv-humor.png" tvg-id="tvoetv-humor",Твоё ТВ Юмор
@@ -635,40 +644,3 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
-
-
-
-# ── test ──────────────────────────────────────────
-# Added: 2026-11-30 17:42:38  (18 URLs in 18 channel group(s))
-# ───────────────────────────────────────────────────
-
-#EXTINF:0 type="stream" group-title="test" logo="", WOOHOO SURF
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://sesctv.org.br/wp-content/uploads/2018/06/SESCTV-ICON.png" group-title="test", Sesc TV (São Paulo/SP)
-https://psix79kagi.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/s1/playlist-1080p.m3u8
-
-
-
-
-# ── test ──────────────────────────────────────────
-# Added: 2026-12-01 15:04:54  (9 URLs in 9 channel group(s))
-# ───────────────────────────────────────────────────
-#EXTINF:-1 tvg-id="ATVAvrupa.tr@SD" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="test",ATV Avrupa (576p)
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
-#EXTINF:-1 tvg-id="CNNj.jp@SD" tvg-logo="https://i.imgur.com/Ft6wEdO.png" group-title="test",CNNj (1080p)
-http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
-#EXTINF:-1 tvg-id="NKTVBangla.in@SD" tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" group-title="test",NK TV Bangla (576p)
-https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="test",beIN Sports 1 France (720p)
-http://92.118.39.47:8081/bein1fr/index.m3u8
-#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-logo="https://vantagetv.eu/vantage_base.png" group-title="test",Vantage Base (720p)
-https://hls.lulzy.eu/vbase_1080/index.m3u8
-#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="test",TL+ (1080p)
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="TV7Kharkiv.ua@SD" tvg-logo="https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png" group-title="test",TV7 Kharkiv (576p)
-https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.ie@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" group-title="test",Sky Sports News (Ireland) (720p)
-http://92.118.39.47:8081/skyarena/index.m3u8
-#EXTINF:-1 tvg-id="CrimePlusInvestigation.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256" group-title="test",Crime + Investigation (Romania)
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
