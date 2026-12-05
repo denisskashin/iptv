@@ -35,7 +35,6 @@ https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318
 
 
 http://ru1.plist.link:3355/FGfpnUmovVu0726/index.m3u8?token=wc1xU1wizX7dGAprm2rsvrzSbtf9q_FXL033CP_eZIjD6GIt2VvBihebKijzT-NB.tg6457680141
-http://138.201.201.47//playlist.php?id=belsattv
 
 #EXTINF:0 group-title="Беларусь",Варяг
 https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
@@ -609,3 +608,20 @@ http://176.113.48.221:8986/65
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-12-05 22:22:27  (1 URLs in 1 channel group(s))
+# ───────────────────────────────────────────────────
+
+#EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="test",Disney Junior (Poland) (576p)
+http://111.88.7.92:8000/play/a00o/index.m3u8
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-12-05 22:58:07  (1 URLs in 1 channel group(s))
+# ───────────────────────────────────────────────────
+#EXTINF:-1 tvg-name="Канал Disney Онлайн" tvg-id="no_epg_mult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/disney_xd.png" group-title="test",Канал Disney Онлайн
+http://185.227.34.179:8080/disney-xd/index.m3u8
