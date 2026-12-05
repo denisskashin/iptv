@@ -41,6 +41,7 @@ http://217.113.25.19:6333/play/a034/index.m3u8
 
 #EXTINF:0 group-title="Amedia" tvg-logo="https://iptvx.one/picons/amedia2.png" tvg-id="amedia2",2
 http://217.113.25.19:6333/play/a01m/index.m3u8
+#http://176.113.48.221:8986/128
 
 
 #EXTINF:0 group-title="Amedia" tvg-logo="https://iptvx.one/picons/amedia-hit.png" tvg-id="amedia-hit",Hit
@@ -443,6 +444,8 @@ http://bde.seeetv.cc/play/7125/16419D145D0E706/video.m3u8
 
 # Z!
 
+http://176.113.48.221:8986/68
+
 #EXTINF:0 group-title="Z!" tvg-logo="https://iptvx.one/picons/z-serial.png" tvg-id="z-serial",Serial HD
 
 #EXTINF:0 group-title="Z!" tvg-logo="https://iptvx.one/picons/z-sitcom.png" tvg-id="z-sitcom",Sitcom HD
@@ -458,6 +461,7 @@ http://217.113.25.19:6333/play/a01k/index.m3u8
 
 #EXTINF:0 group-title="Азия" tvg-logo="https://iptvx.one/picons/kineko.png" tvg-id="kineko",Кинеко
 http://185.121.1.163:8083/Kineko/index.m3u8
+#http://176.113.48.221:8986/115
 
 #EXTINF:0 group-title="Азия" tvg-logo="https://iptvx.one/picons/sapfir.png" tvg-id="sapfir",Сапфир
 
@@ -483,10 +487,14 @@ http://185.76.10.53:8080/srv5/ntv_hit/tracks-v1a1/mono.m3u8?cid=144&did=5366158&
 
 
 
+http://176.113.48.221:8986/44
+
 #EXTINF:0 group-title="Русский" tvg-logo="https://iptvx.one/picons/russky-detektiv.png" tvg-id="russky-detektiv",Русский Детектив
 
 
 
+
+http://176.113.48.221:8986/45
 
 #EXTINF:0 group-title="Русский" tvg-logo="https://iptvx.one/picons/russky-roman.png" tvg-id="russky-roman",Русский роман
 #http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471

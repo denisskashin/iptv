@@ -510,6 +510,7 @@ http://200.10.30.241:8000/play/a01r/index.m3u8
 #https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+#http://176.113.48.221:8986/63
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport2.png" tvg-id="eurosport2",Eurosport 2
 #https://s7.iptv-24.net/1452/playlist.m3u8
@@ -1504,6 +1505,21 @@ http://200.108.187.214:8000/play/a0ku/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",Voyo Events
 http://89.45.22.101:8011/play/a001/index.m3u8
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/d2ZVpVo.png",DSports Uruguay Premium
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",Entel Gol+
+http://186.33.57.100:8000/play/a2il/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",Tigo Sports (Bolivia)
+http://186.33.57.100:8000/play/a27r/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/XcrkfGh.png",TVMax
+http://186.33.57.100:8000/play/a27a/index.m3u8
+
+#EXTINF:0 group-title="Спорт",Конный мир HD
+http://176.113.48.221:8986/145
+
 # Ziggo
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport1-nl.png" tvg-id="ziggo-sport1-nl",Sport
@@ -1691,6 +1707,7 @@ http://ru1.plist.link:3355/RNaoWLSkV5b6138/index.m3u8?token=ktSlluyLH7abBHsNCf4k
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/extreme-sports.png" tvg-id="extreme-sports",Extreme Sports
 http://217.113.25.19:6333/play/a019/index.m3u8
+#http://176.113.48.221:8986/27
 
 
 
