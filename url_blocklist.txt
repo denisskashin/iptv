@@ -124,6 +124,9 @@ h*.video-stream-hosting.de
 *.xdevel.com
 *.cdn.xsg.ge
 *.amazonaws.com
+*.fast.rakuten.tv
+*.wurl.com
+*.futlivehd.com
 
 # --- blocked hosts ---
 cityeden..tv
@@ -912,7 +915,6 @@ stream.radiosibir.ru
 acceso.radiosportstv.online
 stream.radiovan.fm
 s1.radiumcast.top
-euronews-live-spa-es.fast.rakuten.tv
 fl.ralsei.site
 vokta.raytahost.com
 online-video.rbc.ru
@@ -1363,8 +1365,16 @@ ncdn.telewebion.ir
 360tv-live1.boldmss.com
 rundle.tv
 s7.iptv-24.net
+dokagents.site
+vavoo.alwaysdata.net
+stream.onecloudlive.in
+hqf6tcxuhk.singularcdn.net.br
+93.domhsd.com
 
 # --- blocked IPs ---
+91.226.96.110
+45.171.64.30
+85.14.32.26
 195.209.212.23
 138.201.201.47
 77.85.236.219
@@ -1828,6 +1838,8 @@ s7.iptv-24.net
 85.192.24.253
 78.140.48.6
 15.235.9.200
+148.113.160.48
+148.113.160.49
 
 # --- blocked URLs ---
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
@@ -1910,9 +1922,6 @@ http://cdn.play-x.app:2095/concert_UHD/index.m3u8?token=9b5e7b2868a58590ab5ffc55
 http://192.162.37.3:8000/play/a003/index.m3u8
 
 http://ru1.plist.link:3355/rnaowlskv5b020031/index.m3u8?token=ktslluylh7abbhsncf4k14hb_jfjmyb0yp4frnoor6bqscm6ctuyhb4zfjhodlwo.zmeich
-https://s7.iptv-24.net/1009/tracks-v1a1/mono.m3u8
-https://s7.iptv-24.net/1422/tracks-v1a1/mono.m3u8
-https://s7.iptv-24.net/1426/index.m3u8
 
 http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
@@ -1972,23 +1981,10 @@ https://lilac19.pontiscloud.com/live/gt/espn/index.m3u8
 https://lilac19.pontiscloud.com/live/gt/fox/index.m3u8
 https://wapa.hostless.app/wapa-tv-4-2.m3u8
 
-
-# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
-# Добавлено проверкой. Строки без схемы — хосты целиком
-# (совпадение по подстроке), строки с http:// — точное
-# совпадение URL. Блок можно удалить целиком: чекер
-# просто проверит эти ссылки заново.
-
-# --- 2026-11-27 19:14 ---
-# отдельные ссылки (9):
-
-# --- 2026-11-28 09:59 ---
-# отдельные ссылки (5):
 http://103.16.24.4:8083/6.m3u8
 http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://192.99.186.30/stream/250/index.m3u8
 https://live.mnet.mk/hls/mnet-info.m3u8
-https://dokagents.site/live/filmmania/mono.m3u8
 http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://185.76.10.53:8080/srv5/ren_tv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
@@ -2000,25 +1996,9 @@ https://social.tvp.pp.ru/public-playlist/q3sndmn4jxopmxoiax_oauuobfgwrywiwo9sgtl
 178.162.225.117:2082
 200.4.96.59:8825
 38.252.215.33:8000
-# отдельные ссылки (120):
 http://104.238.222.251:8989/278939_.m3u8
 http://143.244.60.30/mtv/index.m3u8
 http://146.19.49.197:81/live/loco_hi/index.m3u8
-http://148.113.160.48:14078
-http://148.113.160.48:14104
-http://148.113.160.48:14105
-http://148.113.160.48:14106
-http://148.113.160.48:14107
-http://148.113.160.48:14108
-http://148.113.160.48:14109
-http://148.113.160.48:14110
-http://148.113.160.48:14111
-http://148.113.160.48:14142
-http://148.113.160.48:14201
-http://148.113.160.49:14133
-http://148.113.160.49:14185
-http://148.113.160.49:14200
-http://148.113.160.49:14213
 http://170.yfvodcdn.com:19980/live/nbatv2/hls.m3u8
 http://179.43.96.253:8000/play/a2a2/index.m3u8
 http://190.103.64.157:4000/play/a017/index.m3u8
@@ -2080,50 +2060,35 @@ http://xui.brfontes.fun:80/411630587/258982082/13950048.ts
 http://xui.brfontes.fun:80/411630587/258982082/13950384.ts
 https://21933.live.streamtheworld.com/rt_rjaac.aac
 https://26523.live.streamtheworld.com/positividade_fmaac.aac
-https://2b5e9aec.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/u3bvcnrzvhjpymfslwv1x1nwzwvkdmlzaw9ux0hmuw/playlist.m3u8
-https://93.domhsd.com/espnpremium/tracks-v1a1/mono.m3u8?ip=149.102.224.57&token=d272ab544a173a100d74501d8cc94dddb85a3ebb-ef-1791692419-1791638419
 https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8?playlistm3ucl
 https://aovivo.maissbt.com/channel.m3u8
 https://apollo-eks.production-public.tubi.io/live/nascar-qqfomb.m3u8
 https://apollo-eks.production-public.tubi.io/live/nhra-tv-z9tgxs.m3u8
-https://cd3bd475.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/tg9jywxob3dfu3blzwr2axnpb25fsext/playlist.m3u8?ads.app_bundle=&ads.channel_brand_id=amdb013116&ads.channel_ext_id=6351981fd9d23b4f110aab94&ads.device_make=&ads.us_privacy=1yny&ads.content_id=961dd3b6-5494-4be4-bb56-877aae5bed1e&ads.device_model=&ads.dnt=&ads.cust_devicename=&ads.content_title=epg%20%20speedvision&ads.channel_company_id=amdp500472&ads.app_name=&ads.ifa_type=&ads.ua=mozilla%2f5.0%20%28windows%20nt%2010.0%3b%20win64%3b%20x64%29%20applewebkit%2f537.36%20%28khtml%2c%20like%20gecko%29%20chrome%2f122.0.0.0%20safari%2f537.36&ads.wurl_name=speedvision&ads.did=&ads.content_provider=speedvision&ads.device_type=&ads.wurl_channel=1325&ads.ip=195.179.200.80&ads.app_store_url=&ads.channel_corp=speedvision%20media%20group%20inc&ads.coppa=0&ads.content_genre=sports&ads.cust_channeltype=channel&page_url=https%25253a%25252f%25252flocalnow.com%25252fchannels%25252fcbs-news-chicago-hyperlocal&width=1920&app_version=0.0.0&device_devicetype=desktop_web&height=1080
 https://cdn1.ayitistream.com/nbatv/index.m3u8
 https://cinedigm-entertainment-corp-thefilmdetective-1-us.ono.wurl.tv/playlist.m3u8
 https://gpuserver3.tier1streams.com/epix/index.m3u8
 https://gpuserver3.tier1streams.com/epix_drive-in/index.m3u8
 https://gpuserver3.tier1streams.com/flix/index.m3u8
 https://gpuserver3.tier1streams.com/fxm/index.m3u8
-https://hqf6tcxuhk.singularcdn.net.br/live/0194f211-4229-749f-a47e-58f819471024/s1/playlist-1080p.m3u8?sjwt=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyj1cmlfc3viijoilzaxotrmmjexltqymjktnzq5zi1hnddlltu4zjgxotq3mtaync8ilcj1awqioijimtq2nmm3yi1jn2e3ltrkmdgtymzkmy00mzfjm2i1nwqyzdeilcjyyxuiom51bgwsimjlesi6zmfsc2usimlpcci6zmfsc2usim5izii6mtc2nzu2ntizmiwiawf0ijoxnzy3nty1mjmylcjlehaioje3otkxmdeymzisimp0asi6imixndy2yzdilwm3ytctngqwoc1izmqzltqzmwmzyju1zdjkmsisimlzcyi6ilnwywxsysj9.rvfi_pgvu1qdfeulnmm9gku7oytfspklzsf3ak0cug8&uid=b1466c7b-c7a7-4d08-bfd3-431c3b55d2d1&magica=sim
-https://khala.futlivehd.com/tntsports/tracks-v1a1/mono.m3u8?ip=149.102.224.57&token=2eadb79167af81610dc28ebca97994eab33c3a04-87-1791692720-1791638720
-https://lala4.futlivehd.com/espnpremium/tracks-v1a1/mono.m3u8?ip=149.102.224.57&token=ba687841accb5e41eebbdc10d8757c0fdbeda300-47-1791692470-1791638470
 https://linear-73.frequency.stream/dist/24i/73/hls/master/playlist.m3u8
 https://live-talktv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/talktv-live/index.m3u8
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/unbeatensports/playlist.m3u8
 https://origin-nxtv.b-cdn.net/soplay_movies/tracks-v1a1/mono.m3u8
-https://romance-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-livechannel-6194/master.m3u8?ads.app_bundle=[app_bundle]&ads.app_name=lg%20channel%20plus&ads.app_store_url=[app_storeurl]&ads.app_version=[app_version]&ads.brand_name=[device_make]&ads.content_livestream=0&ads.device_lmt=[lmt]&ads.device_model=[device_model]&ads.did=[ifa]&ads.fck=[fck]&ads.gdpr_consent=[gdpr_consent]&ads.ifa_type=[ifa_type]&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=romance-rakuten-tv_uk&ads.rtv_content_id=6194&ads.rtv_language=en&ads.viewsize=[viewsize]&channel_id=6194&disable_subtitles=true&publishing_platform_id=2
 https://sbtnews.maissbt.com/3.m3u8
-https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-livechannel-6241/master.m3u8?ads.app_bundle=[app_bundle]&ads.app_name=lg%20channel%20plus&ads.app_store_url=[app_storeurl]&ads.app_version=[app_version]&ads.brand_name=[device_make]&ads.content_livestream=0&ads.device_lmt=[lmt]&ads.device_model=[device_model]&ads.did=[ifa]&ads.fck=[fck]&ads.gdpr_consent=[gdpr_consent]&ads.ifa_type=[ifa_type]&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=sci-fi-rakuten-tv_uk&ads.rtv_content_id=6241&ads.rtv_language=en&ads.viewsize=[viewsize]&channel_id=6241&disable_subtitles=true&publishing_platform_id=2
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ac78411d160e42358ca8cb170222db2b/playlist.m3u8
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 https://telefe.com/api/videos/getsourceurl/694564/0/hls?.m3u8
-https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-livechannel-6482/master.m3u8?ads.app_bundle=[app_bundle]&ads.app_name=lg%20channel%20plus&ads.app_store_url=[app_storeurl]&ads.app_version=[app_version]&ads.brand_name=[device_make]&ads.content_livestream=0&ads.device_lmt=[lmt]&ads.device_model=[device_model]&ads.did=[ifa]&ads.fck=[fck]&ads.gdpr_consent=[gdpr_consent]&ads.ifa_type=[ifa_type]&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=thriller-rakuten-tv_uk&ads.rtv_content_id=6482&ads.rtv_language=en&ads.viewsize=[viewsize]&channel_id=6482&disable_subtitles=true&publishing_platform_id=2
 https://tvnow.best/api/stream/ocotlan0317@gmail.com/chino1976!/livetv.epg/multishow.br.m3u8
 https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
 https://video-auth2.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8
 https://video-auth4.iol.pt/live_tvi_africa/live_tvi_africa/edge_servers/tviafrica-480p/playlist.m3u8
 
-# --- 2026-11-30 17:42 ---
-# отдельные ссылки (784):
 http://200.122.232.149:8000/play/a032/index.m3u8
 http://200.229.147.210:9999/play/a00k/index.m3u8
 http://200.229.147.210:9999/play/a00l/index.m3u8
 http://200.229.147.210:9999/play/a08u/index.m3u8
 
-
-# --- 2026-12-05 10:56 ---
-# хосты, где мертво всё (1):
 45.134.141.161:2200
-# отдельные ссылки (16):
 http://109.104.153.220/tsn-4/index.m3u8
 http://158.172.155.130:8000/play/a0ao/index.m3u8
 http://217.113.25.19:6333/play/a03t/index.m3u8
