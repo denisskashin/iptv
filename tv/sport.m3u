@@ -629,6 +629,12 @@ http://89.45.22.101:8011/play/1/index.m3u8
 #http://45.188.229.33:8000/play/a1ix/index.m3u8
 #http://190.7.19.206:8098/play/a0qm/index.m3u8
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/nlHDv90.png",VTV Plus
+http://186.33.57.100:8000/play/a1st/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/TFXXcIB.png",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png",ON Sports
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 
