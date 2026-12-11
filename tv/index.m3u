@@ -168,7 +168,6 @@ http://217.113.25.19:6333/play/a03n/index.m3u8
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rbk.png" tvg-id="rbk",РБК
 http://217.113.25.19:6333/play/a00k/index.m3u8
-#http://176.113.48.221:8986/103
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rossia-24.png" tvg-id="rossia-24",Россия 24
 
@@ -191,7 +190,6 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/sony.png" tvg-id="sony-tv",.red
 http://176.100.46.245:90/red/index.m3u8
-#http://176.113.48.221:8986/111
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/8kanal-eu.png" tvg-id="8kanal-eu",8tv
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
@@ -213,7 +211,6 @@ http://83.166.243.97:8081/ltv1TNT/1/chunks.m3u8
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/solnce.png" tvg-id="solnce",Солнце
 
 
-http://176.113.48.221:8986/42
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tayna.png" tvg-id="tayna",Тайна
 
@@ -505,7 +502,6 @@ https://cloud-seym.ru/hls/seym_480.m3u8
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/yugra.png" tvg-id="yugra",Югра
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/yurgan.png" tvg-id="yurgan",Юрган
-http://176.113.48.221:8986/83
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/yakutia24.png" tvg-id="yakutia24",Якутия 24
 
@@ -538,14 +534,12 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/pervy.png" tvg-id="pervy",Первый канал
 
-http://176.113.48.221:8986/1
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/prnk-tv.png" tvg-id="prnk-tv",Первый Российский Национальный Канал HD
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/rentv.png" tvg-id="rentv",Рен ТВ
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-id="rossia1",Россия 1
-http://176.113.48.221:8986/90
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sts.png" tvg-id="sts",СТС
 http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
@@ -579,11 +573,9 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tnt4.png" tvg-id="tnt4",ТНТ4
 #http://185.76.10.53:8080/srv5/tnt4_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-http://176.113.48.221:8986/65
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/che.png" tvg-id="che",ЧЕ
 
-http://176.113.48.221:8986/82
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/raz1.png" tvg-id="raz1",RAZ 1
 
@@ -604,3 +596,14 @@ http://176.113.48.221:8986/82
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-12-11 19:10:02  (3 URLs in 2 channel group(s))
+# ───────────────────────────────────────────────────
+#EXTINF:-1 adult="1" tvg-name="Рик и Морти" tvg-id="no_epg_mult" tvg-logo="https://avatars.mds.yandex.net/i?id=f381e43bcbc6d1c5b1f2cab6eee502c2_l-5889060-images-thumbs&n=13" group-title="test",Рик и Морти
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/30171/index.m3u8
+#EXTINF:0 tvg-name="FRESH Rock HD" tvg-id="no_epg_music" tvg-logo="http://epg.one/img2/6276.png" tvg-rec="0" group-title="test",FRESH Rock HD
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18088/index.m3u8
+#http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18090/index.m3u8

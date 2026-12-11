@@ -357,16 +357,9 @@ http://200.10.30.241:8000/play/a01r/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport1.png" tvg-id="eurosport1",Eurosport 1
 http://90.183.52.46:4000/play/a06v/index.m3u8
-#http://176.113.48.221:8986/63
-#https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport2.png" tvg-id="eurosport2",Eurosport 2
 http://46.244.99.71:8181/stream/74/index.m3u8
-#https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport-3-pl.png" tvg-id="eurosport-3-pl",Eurosport 3 Polska
 
@@ -601,7 +594,6 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 http://190.7.19.206:8098/play/a0qm/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/TFXXcIB.png",MGG TV
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png",ON Sports
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
@@ -671,7 +663,6 @@ http://185.121.1.163:8083/FootballHD/index.m3u8
 http://178.172.178.35:8001/play/a00e
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport1-de.png" tvg-id="sport1-de",Sport1 DE
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sky-sport-tennis-de.png" tvg-id="sky-sport-tennis-de",Sky Sport Tennis (DE)
 http://217.113.25.19:6333/play/a007/index.m3u8
@@ -919,13 +910,11 @@ http://27.124.71.27/beIN_Sports_3/index.m3u8
 http://200.108.187.214:8000/play/a0ku/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",El Canal del Fútbol (Ecuador)
-http://186.33.57.100:8000/play/a2bk/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/2nVIjho.png",DT Play (Bolivia)
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт",Конный мир HD
-http://176.113.48.221:8986/145
 
 # Ziggo
 
@@ -946,6 +935,7 @@ http://ru1.plist.link:3355/RNaoWLSkV5b9475/index.m3u8?token=ktSlluyLH7abBHsNCf4k
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/footbolny.png" tvg-id="footbolny",Мяч
 http://ru1.plist.link:3355/RNaoWLSkV5b320064/index.m3u8?token=ktSlluyLH7abBHsNCf4k19id7GYuUxhKS72eyRM79UarD1sWPjG0Olg-UwQz3G7P.zmeich
+#http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/10058/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/football-ru.png" tvg-id="football-ru",Футбол
 
@@ -1043,7 +1033,6 @@ http://ru1.plist.link:3355/RNaoWLSkV5b6138/index.m3u8?token=ktSlluyLH7abBHsNCf4k
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/extreme-sports.png" tvg-id="extreme-sports",Extreme Sports
 http://217.113.25.19:6333/play/a019/index.m3u8
-#http://176.113.48.221:8986/27
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/russian-extreme-uhd.png" tvg-id="russian-extreme-uhd",Russian Extreme Ultra
 #http://ru1.plist.link:3355/RNaoWLSkV5b6378/index.m3u8?token=RnB2Bv92G9VHcaJG_xDsy6zY00c50sf0058s9lzpXszVW_NghYgEl61RbUgorVKa.zmeich
