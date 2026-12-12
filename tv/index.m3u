@@ -602,8 +602,23 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 # ── test ──────────────────────────────────────────
 # Added: 2026-12-11 19:10:02  (3 URLs in 2 channel group(s))
 # ───────────────────────────────────────────────────
+
 #EXTINF:-1 adult="1" tvg-name="Рик и Морти" tvg-id="no_epg_mult" tvg-logo="https://avatars.mds.yandex.net/i?id=f381e43bcbc6d1c5b1f2cab6eee502c2_l-5889060-images-thumbs&n=13" group-title="test",Рик и Морти
 http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/30171/index.m3u8
+
 #EXTINF:0 tvg-name="FRESH Rock HD" tvg-id="no_epg_music" tvg-logo="http://epg.one/img2/6276.png" tvg-rec="0" group-title="test",FRESH Rock HD
 http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18088/index.m3u8
 #http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18090/index.m3u8
+#https://kisstv.siliconweb.com/kissfm/kisstv/chunks.m3u8
+#https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-12-12 18:18:43  (2 URLs in 2 channel group(s))
+# ───────────────────────────────────────────────────
+#EXTINF:-1 tvg-id="TitoTV.es@HD" tvg-logo="https://tvomix.com/Logos/Titotv.png" group-title="test",Tito TV (720p)
+https://cloud.tvomix.com/TITOTV/index.m3u8
+#EXTINF:0 tvg-name="VF Путешествия" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/5994.png" tvg-rec="0" group-title="test",VF Путешествия
+http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/15515/index.m3u8
