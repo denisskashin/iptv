@@ -2113,3 +2113,47 @@ https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 https://hls.lulzy.eu/vxmas_1080/index.m3u8
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 https://r2.amml.in/sony-ten-3-hd/live.m3u8
+
+
+# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
+# Добавлено проверкой. Строки без схемы — хосты целиком
+# (совпадение по подстроке), строки с http:// — точное
+# совпадение URL. Блок можно удалить целиком: чекер
+# просто проверит эти ссылки заново.
+
+# --- 2026-12-16 21:58 ---
+# хосты, где мертво всё (3):
+ahz1seig.lunexas.top
+185.76.10.53:8080
+45.228.233.60:8000
+# отдельные ссылки (30):
+http://178.124.152.238:8088/cinema
+http://178.124.152.238:8088/khl
+http://178.124.152.238:8088/nostalgia
+http://178.124.152.238:8088/sovsec
+http://190.61.101.11:7050/play/a09d/index.m3u8
+http://190.61.101.11:7050/play/a0a2/index.m3u8
+http://190.61.101.11:7050/play/a0ao/index.m3u8
+http://212.233.98.62/0mir/index.m3u8
+http://38.210.3.64:8090/play/a0ke/index.m3u8
+http://38.210.3.64:8090/play/a0kl/index.m3u8
+http://45.184.109.10/live/69393eae6adbc65a68f942022362a202/1552.m3u8
+http://45.184.109.10/live/69393eae6adbc65a68f942022362a202/86.m3u8
+http://hls2.hd-tv.club/2_super/index.m3u8
+http://line.krishkaz.com:80/peterwanke/5f92dc/1478599
+http://line.krishkaz.com:80/peterwanke/5f92dc/1478617
+http://line.krishkaz.com:80/peterwanke/5f92dc/38222
+http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137368
+http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137369
+http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/259698
+https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
+https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/chunklist_w749522209_b5160000_sleng.m3u8
+https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1873224608_b5160000_sleng.m3u8
+https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318557_b2660000_sleng.m3u8
+https://edge53.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694951_b5160000_sleng.m3u8
+https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
+https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=1313540
+https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=177622
+https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=941422
+https://stream-live.lrt.lt/plius/master.m3u8

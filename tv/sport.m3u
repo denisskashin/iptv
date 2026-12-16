@@ -49,12 +49,16 @@ http://181.119.215.61:8000/play/a04q/index.m3u8
 
 #EXTINF:0 group-title="Гольф" tvg-logo="https://www.canalplus.at/media/spthn43t/bild.png",Canal+ Golf
 
+#EXTINF:0 group-title="Гольф" tvg-logo="https://iptvx.one/picons/sportklub-golf-hr.png" tvg-id="sportklub-golf-hr",Sport Klub Golf (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/517
+
 # Единоборства
 
 #EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/box-tv.png" tvg-id="box-tv",Бокс ТВ
 http://ru1.plist.link:3355/RNaoWLSkV5b1037/index.m3u8?token=ktSlluyLH7abBHsNCf4k11RxRRLnoLiTklutmdchWxNXCVazMm6jTWULgAYIOahQ.zmeich
 http://217.113.25.19:6333/play/a03h/index.m3u8
 http://217.113.25.19:6333/play/a00t/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/295395
 
 #EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/poedinok.png" tvg-id="poedinok",Поединок
 
@@ -76,42 +80,58 @@ https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 
 #EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/fightklub-pl.png" tvg-id="fightklub-pl",Fightklub (PL)
 
+#EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/arena-fight.png" tvg-id="arena-fight",Arena Fight (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/541
+
+#EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/sportklub-fight-hr.png" tvg-id="sportklub-fight-hr",Sport Klub Fight (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/558
+
 # Матч!
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-tv.png" tvg-id="match-tv",Матч!
 http://ru1.plist.link:3355/RNaoWLSkV5b7057/index.m3u8?token=ktSlluyLH7abBHsNCf4k11b-htg2DVgJeHgM8URkKCD7p4maHEG6xpBtPdY2sMYi.zmeich
 #http://ru1.plist.link:3355/RNaoWLSkV5b0609/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zaE6O9U3LG9VfJ_X4d8fcp6qgov_WJa44eot8RJ0wB0.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38223
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-arena.png" tvg-id="match-arena",Арена
 http://ru1.plist.link:3355/RNaoWLSkV5b9055/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wckViOU2KhWa5eZQ1Fs3hlsEVy-Bjdo-XntUTV52bDq.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38193
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-boec.png" tvg-id="match-boets",Боец
 http://ru1.plist.link:3355/RNaoWLSkV5b6036/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_h-4nDquinpDueLvG1LglPH9wqfI0rrTk2lX7eMHy8J.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478578
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-igra.png" tvg-id="match-igra",Игра
 http://ru1.plist.link:3355/RNaoWLSkV5b5056/index.m3u8?token=ktSlluyLH7abBHsNCf4k14pUfk8i__viyxP6yVUpAUzfWn9QSvcPx976kFsFtMHs.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478570
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-planeta.png" tvg-id="match-planeta",Планета
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-premiere.png" tvg-id="match-premier",Премьер
 http://ru1.plist.link:3355/RNaoWLSkV5b9135/index.m3u8?token=ktSlluyLH7abBHsNCf4k14Hir7aQkJfbB8eDp-foFBZLTO2tmerMMpLQaYEwAN6J.zmeich
 #http://ru1.plist.link:3355/RNaoWLSkV5b8698/index.m3u8?token=ktSlluyLH7abBHsNCf4k19g5RqCobrVLyCQ5UpLwFUS5DpFV9i63Uj5IXtdfP_MH.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/468168
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478572
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-strana.png" tvg-id="match-nash-sport",Страна
 http://ru1.plist.link:3355/RNaoWLSkV5b0471/index.m3u8?token=ktSlluyLH7abBHsNCf4k1yicHDQl_YAjrLkM7cQX9w4CLF8KHjjXkBg83SF8h4ae.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478571
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-football1.png" tvg-id="match-football1",Футбол 1
 http://ru1.plist.link:3355/RNaoWLSkV5b0061/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wwx34cKsOXsrsJTzh6_feL-jkddK1K1J9_KFTGTbqD6.zmeich
 http://217.113.25.19:6333/play/a037/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38191
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-football2.png" tvg-id="match-football2",Футбол 2
 http://ru1.plist.link:3355/RNaoWLSkV5b7062/index.m3u8?token=ktSlluyLH7abBHsNCf4k15JQaR68JpWhpAIbLyJcTGQ8x_eXWSXxVZvvpMhs4-FS.zmeich
 http://217.113.25.19:6333/play/a039/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38190
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-football3.png" tvg-id="match-football3",Футбол 3
 #http://176.100.46.245:90/matchfootball3/index.m3u8
 #http://ru1.plist.link:3355/RNaoWLSkV5b1063/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-omsBiE-Y7VGeB7HuLdaujvc0iI9RMGqaXhd3jrfYnN.zmeich
 http://217.113.25.19:6333/play/a03a/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38189
 
 # Окко
 
@@ -348,18 +368,25 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #http://181.119.215.61:8000/play/a05r/index.m3u8
 #http://190.7.19.206:8098/play/a0oz/index.m3u8
 #http://200.108.187.214:8000/play/a091/index.m3u8
+#http://190.61.101.11:7050/play/a09k/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/espn2-us.png" tvg-id="espn2-us",ESPN 2
 http://200.10.30.241:8000/play/a01r/index.m3u8
 #http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #http://181.119.215.61:8000/play/a05s/index.m3u8
 #http://190.7.19.206:8098/play/a0oy/index.m3u8
+#http://190.61.101.11:7050/play/a05c/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport1.png" tvg-id="eurosport1",Eurosport 1
 http://90.183.52.46:4000/play/a06v/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38187
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/520
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/566
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport2.png" tvg-id="eurosport2",Eurosport 2
 http://46.244.99.71:8181/stream/74/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/38186
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/521
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport-3-pl.png" tvg-id="eurosport-3-pl",Eurosport 3 Polska
 
@@ -515,6 +542,7 @@ http://ru1.plist.link:3355/RNaoWLSkV5b420074/index.m3u8?token=ktSlluyLH7abBHsNCf
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/viasat-sport.png" tvg-id="viasat-sport",Viju+ Sport
 http://ru1.plist.link:3355/RNaoWLSkV5b9475/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wVoH7BablWViMOA0keeGxhIsNqxwNK0LwSClrplIHjh.zmeich
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478573
 
 #EXTINF:0 group-title="Спорт",ACI Sport TV SD
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
@@ -661,6 +689,7 @@ http://185.121.1.163:8083/FootballHD/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport-tv-by.png" tvg-id="sport-tv-by",Спорт ТВ (Беларусь)
 http://178.172.178.35:8001/play/a00e
+#http://media1.skifnet.by/sporttv/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport1-de.png" tvg-id="sport1-de",Sport1 DE
 
@@ -701,30 +730,37 @@ http://181.119.215.61:8000/play/a07o/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 2
 http://181.119.215.61:8000/play/a07p/index.m3u8
+#http://190.61.101.11:7050/play/a04v/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 3
 http://181.119.215.61:8000/play/a07i/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Deportes TVC
 http://181.119.215.61:8000/play/a061/index.m3u8
+#http://190.61.101.11:7050/play/a06t/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 4
 http://181.119.215.61:8000/play/a05x/index.m3u8
 #http://190.7.19.206:8098/play/a0nv/index.m3u8
+#http://190.61.101.11:7050/play/a08p/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 3
 http://181.119.215.61:8000/play/a05t/index.m3u8
 #http://190.7.19.206:8098/play/a0p0/index.m3u8
 #http://200.108.187.214:8000/play/a0c3/index.m3u8
+#http://190.61.101.11:7050/play/a05d/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 5
 http://181.119.215.61:8000/play/a05y/index.m3u8
+#http://190.61.101.11:7050/play/a06j/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 6
 http://181.119.215.61:8000/play/a05u/index.m3u8
+#http://190.61.101.11:7050/play/a05e/index.m3u8
 
 #EXTINF:0 group-title="Спорт",TUDN
 http://181.119.215.61:8000/play/a07v/index.m3u8
+#http://190.61.101.11:7050/play/a04m/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Latin America Sport
 http://181.119.215.61:8000/play/a03j/index.m3u8
@@ -821,9 +857,99 @@ http://190.7.19.206:8098/play/a0mn/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tring-sport-3-al.png" tvg-id="tring-sport-3-al",Tring Sport 3 (AL)
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-1.png" tvg-id="arena-premium-1",Arena Premium 1 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/523
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/522
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-2.png" tvg-id="arena-premium-2",Arena Premium 2 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/525
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/524
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-3.png" tvg-id="arena-premium-3",Arena Premium 3 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/527
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/526
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-4-rs.png" tvg-id="arena-premium-4-rs",Arena Premium 4 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/84610
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-5-rs.png" tvg-id="arena-premium-5-rs",Arena Premium 5 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91209
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-1.png" tvg-id="arena-sport-1",Arena Sport 1 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/529
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/528
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-2.png" tvg-id="arena-sport-2",Arena Sport 2 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/531
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/530
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-3.png" tvg-id="arena-sport-3",Arena Sport 3 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/533
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/532
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-4.png" tvg-id="arena-sport-4",Arena Sport 4 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/535
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/534
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-5.png" tvg-id="arena-sport-5",Arena Sport 5 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/536
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-8.png" tvg-id="arena-sport-8",Arena Sport 8 (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/540
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-esport-rs.png" tvg-id="arena-esport-rs",Arena Esport (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/543
+
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-9-rs.png" tvg-id="arena-sport-9-rs",Arena Sport 9 (RS)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-1x2-rs.png" tvg-id="arena-sport-1x2-rs",Arena Sport 1x2 (RS)
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-1-hr.png" tvg-id="arena-sport-1-hr",Arena Sport 1 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/493
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/492
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-2-hr.png" tvg-id="arena-sport-2-hr",Arena Sport 2 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/495
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/494
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-3-hr.png" tvg-id="arena-sport-3-hr",Arena Sport 3 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/497
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/496
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-4-hr.png" tvg-id="arena-sport-4-hr",Arena Sport 4 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/499
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/498
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-5-hr.png" tvg-id="arena-sport-5-hr",Arena Sport 5 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/501
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/500
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-6-hr.png" tvg-id="arena-sport-6-hr",Arena Sport 6 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/502
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-7-hr.png" tvg-id="arena-sport-7-hr",Arena Sport 7 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/503
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-8-hr.png" tvg-id="arena-sport-8-hr",Arena Sport 8 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/504
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-9-hr.png" tvg-id="arena-sport-9-hr",Arena Sport 9 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/505
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-10-hr.png" tvg-id="arena-sport-10-hr",Arena Sport 10 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/506
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-1-slo.png" tvg-id="arena-sport-1-slo",Arena Sport 1 (SI)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/568
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-premium-1.png",Arena Premium 1 (BA)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/477
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-3.png",Arena Sport 3 (BA)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/482
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/arena-sport-6.png",Arena Sport 6 (BA)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/485
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/bein-sports-max-1-tr.png" tvg-id="bein-sports-max-1-tr",beIN Sports Max 1 (TR)
 
@@ -916,6 +1042,70 @@ https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт",Конный мир HD
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-01-hr.png" tvg-id="sportklub-01-hr",Sport Klub 1 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/510
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/509
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-02-hr.png" tvg-id="sportklub-02-hr",Sport Klub 2 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91211
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91210
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-03-hr.png" tvg-id="sportklub-03-hr",Sport Klub 3 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/514
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/513
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-04-hr.png" tvg-id="sportklub-04-hr",Sport Klub 4 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/515
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-05-hr.png" tvg-id="sportklub-05-hr",Sport Klub 5 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/516
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-06-hr.png" tvg-id="sportklub-06-hr",Sport Klub 6 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91202
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-07-hr.png" tvg-id="sportklub-07-hr",Sport Klub 7 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91203
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-08-hr.png" tvg-id="sportklub-08-hr",Sport Klub 8 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91204
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-09-hr.png" tvg-id="sportklub-09-hr",Sport Klub 9 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91205
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-10-hr.png" tvg-id="sportklub-10-hr",Sport Klub 10 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91206
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-11-hr.png" tvg-id="sportklub-11-hr",Sport Klub 11 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91207
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportklub-12-hr.png" tvg-id="sportklub-12-hr",Sport Klub 12 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/91208
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/max-sport-1-hr.png" tvg-id="max-sport-1-hr",Max Sport 1 (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/490
+#http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/489
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/K9uJmvP.png",Nova Sport (BA)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/487
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport1-slo.png" tvg-id="sport1-slo",Sport TV 1 (SI)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/563
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/fox-sports1-mx.png" tvg-id="fox-sports1-mx",Fox Sports (MX)
+http://190.61.101.11:7050/play/a08t/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/fox-sports2-mx.png" tvg-id="fox-sports2-mx",Fox Sports 2 (MX)
+http://190.61.101.11:7050/play/a08v/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/3lOZWeD.png",Fox Sports Premium (MX)
+http://190.61.101.11:7050/play/a08u/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/GOQ9zOI.png",America Sports
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg",Azteca Deportes
+http://190.61.101.11:7050/play/a08l/index.m3u8
+
 # Ziggo
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport1-nl.png" tvg-id="ziggo-sport1-nl",Sport
@@ -997,9 +1187,11 @@ http://ru1.plist.link:3355/RNaoWLSkV5b4333/index.m3u8?token=nLVo5iYzf6PuKC_59pJY
 
 #EXTINF:0 group-title="Футбол",FUTV
 http://181.119.215.61:8000/play/a05f/index.m3u8
+#http://190.61.101.11:7050/play/a05o/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/sky-sports-laliga-mx.png" tvg-id="sky-sports-laliga-mx",Sky Sports LaLiga
 http://181.119.215.61:8000/play/a07q/index.m3u8
+#http://190.61.101.11:7050/play/a04g/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-md.png" tvg-id="setanta-md",Setanta Sports Moldova
 
@@ -1011,6 +1203,15 @@ http://181.119.215.61:8000/play/a07q/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/v-sport-football-se.png" tvg-id="v-sport-football-se",V Sport Football (SE)
 
+#EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/hajduk-hr.png" tvg-id="hajduk-hr",Hajduk TV (HR)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/518
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://i.imgur.com/oxHaNOZ.png",Zvezda TV (RS)
+http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/250
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",Fox+ Premier Liga
+http://190.61.101.11:7050/play/a08w/index.m3u8
+
 # Хоккей
 
 #EXTINF:0 group-title="Хоккей" tvg-logo="https://iptvx.one/picons/xokkejny.png" tvg-id="xokkejny",Хоккей ТВ
@@ -1020,6 +1221,7 @@ http://ru1.plist.link:3355/RNaoWLSkV5b020063/index.m3u8?token=ktSlluyLH7abBHsNCf
 #EXTINF:0 group-title="Хоккей" tvg-logo="https://iptvx.one/picons/kxl.png" tvg-id="kxl",KHL
 #http://ru1.plist.link:3355/RNaoWLSkV5b0034/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_9GswedXhRs4Zy19pzWvdMQosyTXxm5f3511zKoOoaF.zmeich
 http://217.113.25.19:6333/play/a00e/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/98669
 
 #EXTINF:0 group-title="Хоккей" tvg-logo="https://iptvx.one/picons/kxl-hd.png" tvg-id="kxl-hd",KHL Prime
 http://ru1.plist.link:3355/RNaoWLSkV5b6138/index.m3u8?token=ktSlluyLH7abBHsNCf4k10r1H6W1oOA4wozW3K7Vq_IvPm_cc__BwUArILoG_ZYe.zmeich
@@ -1036,8 +1238,11 @@ http://ru1.plist.link:3355/RNaoWLSkV5b6138/index.m3u8?token=ktSlluyLH7abBHsNCf4k
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/russky-ekstrim.png" tvg-id="russky-ekstrim",Русский Экстрим
 
+http://line.krishkaz.com:80/peterwanke/5F92DC/98660
+
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/extreme-sports.png" tvg-id="extreme-sports",Extreme Sports
 http://217.113.25.19:6333/play/a019/index.m3u8
+#http://line.krishkaz.com:80/peterwanke/5F92DC/1478574
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/russian-extreme-uhd.png" tvg-id="russian-extreme-uhd",Russian Extreme Ultra
 #http://ru1.plist.link:3355/RNaoWLSkV5b6378/index.m3u8?token=RnB2Bv92G9VHcaJG_xDsy6zY00c50sf0058s9lzpXszVW_NghYgEl61RbUgorVKa.zmeich
