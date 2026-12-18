@@ -8,22 +8,15 @@ http://217.113.25.19:6333/play/a017/index.m3u8
 
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus1hd.png" tvg-id="belarus1",Беларусь 1
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/chunklist_w749522209_b5160000_sleng.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus2hd.png" tvg-id="belarus2",Беларусь 2
 
-#https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
-
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus24.png" tvg-id="belarus24",Беларусь 24
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/playlist.m3u8
-#https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1873224608_b5160000_sleng.m3u8
-#https://edge53.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 #http://78.30.254.212:8080/belarus24/index.m3u8
 #http://ott-7.sevstar.net/belarus24/index.m3u8
 #http://line.krishkaz.com:80/peterwanke/5F92DC/1478563
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus3hd.png" tvg-id="belarus3",Беларусь 3
-https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694951_b5160000_sleng.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus4-vitebsk.png" tvg-id="belarus4-vitebsk",Беларусь 4 Витебск
 
@@ -31,15 +24,11 @@ https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694
 http://46.56.85.151:8080/0.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belarus5hd.png" tvg-id="belarus5",Беларусь 5
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318557_b2660000_sleng.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/belsat.png" tvg-id="belsat",Белсат ТВ
-
-
 http://ru1.plist.link:3355/FGfpnUmovVu0726/index.m3u8?token=wc1xU1wizX7dGAprm2rsvrzSbtf9q_FXL033CP_eZIjD6GIt2VvBihebKijzT-NB.tg6457680141
 
 #EXTINF:0 group-title="Беларусь",Варяг
-https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/zvyazda-by.png" tvg-id="zvyazda-by",Звязда
 
@@ -61,9 +50,6 @@ https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/stv-by.png" tvg-id="stv-by",СТВ
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
-#https://edge53.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist_w1093126388.m3u8
-#https://edge56.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist_w357074489.m3u8
-#https://ngtrk.dc.beltelecom.by/ctv/_definst_/ctv.stream/playlist.m3u8
 #http://line.krishkaz.com:80/peterwanke/5F92DC/735409
 
 #EXTINF:0 group-title="Беларусь" tvg-logo="https://iptvx.one/picons/tv3-by.png" tvg-id="tv3-by",ТВ3 (Беларусь)
@@ -239,7 +225,6 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/787678
 
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-ru.png" tvg-id="tv3-ru",ТВ3
-http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #http://line.krishkaz.com:80/peterwanke/5F92DC/38221
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-int.png" tvg-id="tv3-int",ТВ3 International
@@ -271,6 +256,7 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 #https://tv.mobyservice.ru/livetv/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/okko-tv.png" tvg-id="okko-tv",Okko TV
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
 
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/ostwest.png" tvg-id="ostwest",OstWest
@@ -296,6 +282,7 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 #http://190.7.19.206:8098/play/a0mh/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/mtv-europe.png" tvg-id="mtv-europe",MTV Europe
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tvplay-svoyaigra.png" tvg-id="tvplay-svoyaigra",TVPlay Своя Игра
 
@@ -582,7 +569,6 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/38226
 #http://line.krishkaz.com:80/peterwanke/5F92DC/1478580
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sts.png" tvg-id="sts",СТС
-http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/subbota.png" tvg-id="super",Суббота!
 
@@ -622,7 +608,6 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #http://84.38.180.145:8080/tvoetv_humor/index.m3u8
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tnt4.png" tvg-id="tnt4",ТНТ4
-#http://185.76.10.53:8080/srv5/tnt4_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478582
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/che.png" tvg-id="che",ЧЕ

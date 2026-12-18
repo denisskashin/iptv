@@ -127,6 +127,7 @@ h*.video-stream-hosting.de
 *.fast.rakuten.tv
 *.wurl.com
 *.futlivehd.com
+*.beltelecom.by
 
 # --- blocked hosts ---
 cityeden..tv
@@ -230,15 +231,6 @@ cdn.balelbrus.com
 bear-tv.net
 tv.beatfm.nl
 server.bellaradio.it
-centrfm.dc.beltelecom.by
-ctv.dc.beltelecom.by
-edge50.dc.beltelecom.by
-edge51.dc.beltelecom.by
-edge52.dc.beltelecom.by
-edge55.dc.beltelecom.by
-edge59.dc.beltelecom.by
-live.dc.beltelecom.by
-stream1.dc.beltelecom.by
 betkinglive.online
 stream01.bgu.ru
 webtvstream.bhtelecom.ba
@@ -1376,6 +1368,8 @@ bygeremixd.alwaysdata.net
 cdn.pishow.tv
 cdn.play-x.app
 r.eu.cdn-redge.media
+ahz1seig.lunexas.top
+
 
 # --- blocked IPs ---
 176.113.48.221
@@ -1854,33 +1848,13 @@ r.eu.cdn-redge.media
 15.235.9.200
 148.113.160.48
 148.113.160.49
+185.76.10.53
 
 # --- blocked URLs ---
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
 http://streaming.astrakhan.ru/proastrakhanhd/tracks-v1a1/index.m3u8
 http://streaming.astrakhan.ru/proastrakhanhd/tracks-v1a1/mono.ts.m3u8
 http://streaming.astrakhan.ru/proastrakhanhd/tracks-v2a1/mono.ts.m3u8
-http://ngtrk.dc.beltelecom.by/ctv/ctv.stream/chunklist.m3u8
-https://ngtrk.dc.beltelecom.by/ctv/ctv.stream/chunklist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_w1244197741_b1460000_sleng.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2.smil/chunklist_w684715497_b1460000_sleng.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2.smil/chunklist_w695777312_b5160000_sleng.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w_b1010000_sleng.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w_b1460000_sleng.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/index.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/vtv/_definst_/bt4.stream/playlist.m3u8
-https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
 
 http://cdn.play-x.app:2095/muzyka_yaponii_uhd/index.m3u8?token=9b5e7b2868a58590ab5ffc55450e6410eea9c5fb
 http://cdn.play-x.app:2095/orel_i_reshka_uhd/index.m3u8?token=9b5e7b2868a58590ab5ffc55450e6410eea9c5fb
@@ -1936,11 +1910,6 @@ http://cdn.play-x.app:2095/concert_UHD/index.m3u8?token=9b5e7b2868a58590ab5ffc55
 http://192.162.37.3:8000/play/a003/index.m3u8
 
 http://ru1.plist.link:3355/rnaowlskv5b020031/index.m3u8?token=ktslluylh7abbhsncf4k14hb_jfjmyb0yp4frnoor6bqscm6ctuyhb4zfjhodlwo.zmeich
-
-http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-http://185.76.10.53:8080/srv5/kinojam2/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-
 http://92.114.85.87:8010/play/a005/index.m3u8
 http://92.114.85.87:8010/play/a009/index.m3u8
 http://92.114.85.87:8010/play/a00g/index.m3u8
@@ -1948,13 +1917,10 @@ http://92.114.85.87:8010/play/a00i/index.m3u8
 
 https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
 
-http://185.76.10.53:8080/srv5/super/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://200.115.120.1:8000/play/ca82266/index.m3u8
 
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 http://92.114.85.87:8016/play/a00b/index.m3u8
-
-http://185.76.10.53:8080/srv5/ntv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
 
 http://181.119.215.61:8000/play/a04r/index.m3u8
@@ -1968,7 +1934,6 @@ https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
 https://cdn.acnlive.net/liveapp/streams/hold_the_line.m3u8
 http://ed00856c.ottolok.net/iptv/9TEF53NVQBBLQZDGQSTSR6ZD/32165/index.m3u8
 
-http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8
 https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8
 
@@ -1990,18 +1955,13 @@ https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8
 
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
 http://138.59.227.20:8000/play/a085/index.m3u8
-http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 https://lilac19.pontiscloud.com/live/gt/espn/index.m3u8
 https://lilac19.pontiscloud.com/live/gt/fox/index.m3u8
 https://wapa.hostless.app/wapa-tv-4-2.m3u8
 
 http://103.16.24.4:8083/6.m3u8
-http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 http://192.99.186.30/stream/250/index.m3u8
 https://live.mnet.mk/hls/mnet-info.m3u8
-http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-http://185.76.10.53:8080/srv5/ren_tv_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-http://185.76.10.53:8080/srv5/sts_love/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 https://glserver1.tamashaland.com/live/abch96886yznrbgoiqtnnq__/stream_0.m3u8
 https://social.tvp.pp.ru/public-playlist/q3sndmn4jxopmxoiax_oauuobfgwrywiwo9sgtlt7ni/3988.m3u8
@@ -2108,25 +2068,11 @@ http://158.172.155.130:8000/play/a0ao/index.m3u8
 http://217.113.25.19:6333/play/a03t/index.m3u8
 http://92.118.39.47:8081/bein1fr/index.m3u8
 http://92.118.39.47:8081/skyarena/index.m3u8
-http://ahz1seig.lunexas.top/iptv/5pedn3va439b8ktvxul7lxbr/18084/index.m3u8
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 https://hls.lulzy.eu/vxmas_1080/index.m3u8
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 https://r2.amml.in/sony-ten-3-hd/live.m3u8
-
-
-# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
-# Добавлено проверкой. Строки без схемы — хосты целиком
-# (совпадение по подстроке), строки с http:// — точное
-# совпадение URL. Блок можно удалить целиком: чекер
-# просто проверит эти ссылки заново.
-
-# --- 2026-12-16 21:58 ---
-# хосты, где мертво всё (3):
-ahz1seig.lunexas.top
-185.76.10.53:8080
 45.228.233.60:8000
-# отдельные ссылки (30):
 http://178.124.152.238:8088/cinema
 http://178.124.152.238:8088/khl
 http://178.124.152.238:8088/nostalgia
@@ -2147,13 +2093,29 @@ http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137368
 http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137369
 http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/259698
 https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/chunklist_w749522209_b5160000_sleng.m3u8
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1873224608_b5160000_sleng.m3u8
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_w1049318557_b2660000_sleng.m3u8
-https://edge53.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694951_b5160000_sleng.m3u8
 https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
 https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=1313540
 https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=177622
 https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=941422
 https://stream-live.lrt.lt/plius/master.m3u8
+
+
+# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
+# Добавлено проверкой. Строки без схемы — хосты целиком
+# (совпадение по подстроке), строки с http:// — точное
+# совпадение URL. Блок можно удалить целиком: чекер
+# просто проверит эти ссылки заново.
+
+# --- 2026-12-17 21:53 ---
+# отдельные ссылки (2):
+http://line.krishkaz.com:80/peterwanke/5f92dc/1478571
+http://line.krishkaz.com:80/peterwanke/5f92dc/1478578
+
+# --- 2026-12-18 09:11 ---
+# отдельные ссылки (6):
+http://190.7.19.206:8098/play/a0md/index.m3u8
+http://190.7.19.206:8098/play/a0nw/index.m3u8
+http://190.7.19.206:8098/play/a0pu/index.m3u8
+https://betistv-live.flumotion.com/amikphpfcg88hbz85cpsvg/1797551083/betistv/live_all/playlist.m3u8
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+https://streaming.alwaysdata.net/tudn.php
