@@ -256,7 +256,6 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 #https://tv.mobyservice.ru/livetv/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/okko-tv.png" tvg-id="okko-tv",Okko TV
-https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
 
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/ostwest.png" tvg-id="ostwest",OstWest
@@ -611,8 +610,6 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478582
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/che.png" tvg-id="che",ЧЕ
-
-
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478583
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/raz1.png" tvg-id="raz1",RAZ 1
@@ -634,3 +631,11 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478583
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
+
+
+
+# ── test ──────────────────────────────────────────
+# Added: 2026-12-18 10:33:17  (1 URLs in 1 channel group(s))
+# ───────────────────────────────────────────────────
+#EXTINF:-1 tvg-id="FTFSports.us@SD" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="test",FTF Sports (720p)
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
