@@ -46,6 +46,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:0 group-title="Гольф" tvg-logo="https://iptvx.one/picons/golf-cnl-us.png" tvg-id="golf-cnl-us",Golf Channel
 http://181.119.215.61:8000/play/a04q/index.m3u8
 #http://181.119.215.61:8000/play/a0h1/index.m3u8
+#http://190.234.242.218:9000/play/a0hu/index.m3u8
 
 #EXTINF:0 group-title="Гольф" tvg-logo="https://www.canalplus.at/media/spthn43t/bild.png",Canal+ Golf
 
@@ -88,6 +89,7 @@ https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 http://ru1.plist.link:3355/RNaoWLSkV5b7057/index.m3u8?token=ktSlluyLH7abBHsNCf4k11b-htg2DVgJeHgM8URkKCD7p4maHEG6xpBtPdY2sMYi.zmeich
 #http://ru1.plist.link:3355/RNaoWLSkV5b0609/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zaE6O9U3LG9VfJ_X4d8fcp6qgov_WJa44eot8RJ0wB0.zmeich
 #http://line.krishkaz.com:80/peterwanke/5F92DC/38223
+#http://185.249.173.133:3333/play/a0as/index.m3u8
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-arena.png" tvg-id="match-arena",Арена
 http://ru1.plist.link:3355/RNaoWLSkV5b9055/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wckViOU2KhWa5eZQ1Fs3hlsEVy-Bjdo-XntUTV52bDq.zmeich
@@ -361,8 +363,9 @@ http://92.83.151.161:8808/play/a04d/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #http://181.119.215.61:8000/play/a05r/index.m3u8
 #http://190.7.19.206:8098/play/a0oz/index.m3u8
-#http://200.108.187.214:8000/play/a091/index.m3u8
 #http://190.61.101.11:7050/play/a09k/index.m3u8
+#http://190.234.242.218:9000/play/a0ji/index.m3u8
+#http://190.60.44.98:9000/play/a0xe/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/espn2-us.png" tvg-id="espn2-us",ESPN 2
 http://200.10.30.241:8000/play/a01r/index.m3u8
@@ -370,6 +373,7 @@ http://200.10.30.241:8000/play/a01r/index.m3u8
 #http://181.119.215.61:8000/play/a05s/index.m3u8
 #http://190.7.19.206:8098/play/a0oy/index.m3u8
 #http://190.61.101.11:7050/play/a05c/index.m3u8
+#http://190.234.242.218:9000/play/a0jl/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport1.png" tvg-id="eurosport1",Eurosport 1
 http://90.183.52.46:4000/play/a06v/index.m3u8
@@ -554,6 +558,9 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:0 group-title="Спорт",ESPN Premium (Argentina)
 http://205.235.6.29:8000/play/a0wl/index.m3u8
 #http://190.7.19.206:8098/play/a0nx/index.m3u8
+#http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#http://190.234.242.218:9000/play/a0kp/index.m3u8
+#http://190.60.44.98:9000/play/a0xi/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 4 (Brazil)
 http://181.78.197.59:8000/play/a07n/index.m3u8
@@ -570,7 +577,8 @@ http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:0 group-title="Спорт",TNT Sports (Chile)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tnt-sports-prem-ar.png" tvg-id="tnt-sports-prem-ar",TNT Sports Premium (Argentina)
-#http://181.78.79.131:8000/play/a0q9
+
+http://190.234.242.218:9000/play/a0lu/index.m3u8
 
 #EXTINF:0 group-title="Спорт",TNT Sports (Argentina)
 http://181.78.79.131:8000/play/a0mo
@@ -705,10 +713,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playl
 
 #EXTINF:0 group-title="Спорт",Claro Sports 1
 http://181.119.215.61:8000/play/a07o/index.m3u8
+#http://190.234.242.218:9000/play/a0j6/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 2
 http://181.119.215.61:8000/play/a07p/index.m3u8
 #http://190.61.101.11:7050/play/a04v/index.m3u8
+#http://190.60.44.98:9000/play/a0x6/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 3
 http://181.119.215.61:8000/play/a07i/index.m3u8
@@ -721,21 +731,28 @@ http://181.119.215.61:8000/play/a061/index.m3u8
 http://181.119.215.61:8000/play/a05x/index.m3u8
 #http://190.7.19.206:8098/play/a0nv/index.m3u8
 #http://190.61.101.11:7050/play/a08p/index.m3u8
+#http://190.234.242.218:9000/play/a0gv/index.m3u8
+#http://190.60.44.98:9000/play/a0y3/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 3
 http://181.119.215.61:8000/play/a05t/index.m3u8
 #http://190.7.19.206:8098/play/a0p0/index.m3u8
-#http://200.108.187.214:8000/play/a0c3/index.m3u8
 #http://190.61.101.11:7050/play/a05d/index.m3u8
+#http://190.234.242.218:9000/play/a0fq/index.m3u8
+#http://190.60.44.98:9000/play/a0vy/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 5
 http://181.119.215.61:8000/play/a05y/index.m3u8
 #http://190.61.101.11:7050/play/a06j/index.m3u8
+#http://190.234.242.218:9000/play/a0fh/index.m3u8
+#http://190.60.44.98:9000/play/a0vm/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",ESPN 6
 http://181.119.215.61:8000/play/a05u/index.m3u8
 #http://190.61.101.11:7050/play/a05e/index.m3u8
 #http://38.250.174.39:8199/play/a01a/index.m3u8
+#http://190.234.242.218:9000/play/a0fb/index.m3u8
+#http://190.60.44.98:9000/play/a0vf/index.m3u8
 
 #EXTINF:0 group-title="Спорт",TUDN
 http://181.119.215.61:8000/play/a07v/index.m3u8
@@ -776,10 +793,13 @@ https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:0 group-title="Спорт",ESPN 7
 http://179.1.143.53:8000/play/a00g/index.m3u8
 #http://205.235.6.29:8000/play/a0zv/index.m3u8
+#http://190.234.242.218:9000/play/a0go/index.m3u8
+#http://190.60.44.98:9000/play/a0xw/index.m3u8
 
 #EXTINF:0 group-title="Спорт",DSports
 http://177.10.184.60:8002/play/a006/index.m3u8
 #http://190.7.19.206:8098/play/a0qn/index.m3u8
+#http://190.234.242.218:9000/play/a09d/index.m3u8
 
 #EXTINF:0 group-title="Спорт",NBC Sports
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
@@ -975,7 +995,6 @@ http://27.124.71.27/beIN_Sports_3/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/v-sport-extra-se.png" tvg-id="v-sport-extra-se",V Sport Extra (SE)
 
 #EXTINF:0 group-title="Спорт",PX Sports
-http://200.108.187.214:8000/play/a0ku/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",El Canal del Fútbol (Ecuador)
 

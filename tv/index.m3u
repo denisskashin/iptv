@@ -219,7 +219,6 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478591
 
 
 
-http://line.krishkaz.com:80/peterwanke/5F92DC/787678
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tayna.png" tvg-id="tayna",Тайна
 
@@ -635,7 +634,39 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478583
 
 
 # ── test ──────────────────────────────────────────
-# Added: 2026-12-18 10:33:17  (1 URLs in 1 channel group(s))
+# Added: 2026-12-19 20:25:04  (17 URLs in 17 channel group(s))
 # ───────────────────────────────────────────────────
-#EXTINF:-1 tvg-id="FTFSports.us@SD" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="test",FTF Sports (720p)
-https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#EXTINF:-1 tvg-id="ATVPlus.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" group-title="test",ATV+ (1080p)
+http://190.93.224.42/ATV-PLUS/index.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="test",BBC News UK HD (720p)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RNN.do@DOS" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="test",RNN DOS (1080p)
+https://live.obitv.com.do/canal67.m3u8
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="test",HBO+ Latin America (1080p)
+https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="test",Disney Channel Latin America (1080p)
+http://45.185.163.75:8000/play/a02j/index.m3u8
+#EXTINF:-1 tvg-id="ClaroVisionTV.do@SD" tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="test",Claro Vision TV (720p) [Not 24/7]
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="test",TNT Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="test",TNT Latin America Pacific (1080p)
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+#EXTINF:0 group-title="test",DSPORTS+ HD
+http://190.234.242.218:9000/play/a09g/index.m3u8
+#EXTINF:-1 group-title="test",Zee Russia
+http://185.249.173.133:3333/play/a08y/index.m3u8
+#EXTINF:0 group-title="test",DSPORTS2 HD
+http://190.234.242.218:9000/play/a09f/index.m3u8
+#EXTINF:0 group-title="test",ESPN COL HD
+http://190.60.44.98:9000/play/a00i/index.m3u8
+#EXTINF:-1 group-title="test",viju TV1000 р
+http://185.249.173.133:3333/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="test",Кино 24
+http://185.249.173.133:3333/play/a09p/index.m3u8
+#EXTINF:-1 group-title="test",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
+#EXTINF:-1 group-title="test",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
+#EXTINF:-1 group-title="test",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
