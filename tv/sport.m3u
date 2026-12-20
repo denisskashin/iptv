@@ -150,8 +150,9 @@ http://ru1.plist.link:3355/RNaoWLSkV5b7602/index.m3u8?token=nLVo5iYzf6PuKC_59pJY
 #EXTINF:0 group-title="Спорт",Спорт-2 (Украина)
 http://ru1.plist.link:3355/RNaoWLSkV5b0603/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa8NHzbbym8wShhJI5QQFtwCylZWLwscVYlr5RWDGsUT_.zmeich
 
-#EXTINF:0 group-title="Спорт",Суспільне Спорт
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" tvg-id="suspilne-sport-ua",Суспільне Спорт
 http://ru1.plist.link:3355/RNaoWLSkV5b020095/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa6ItAO1KtgyfcB-Xaoi16STzdzcWbrtACrFcxvFVuHUA.zmeich
+#http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 
 #EXTINF:0 group-title="Спорт",CCTV-Billiards
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
@@ -373,6 +374,7 @@ http://185.249.173.133:3333/play/a03j/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="http://icon.ru-tv.site/icon/Ragbi%20TV.png",Ragbi TV
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/rai-sport.png" tvg-id="rai-sport",Rai Sport
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/setanta-kz.png" tvg-id="setanta-kz",Setanta Qazaqstan
 #http://ru1.plist.link:3355/RNaoWLSkV5b020071/index.m3u8?token=ktSlluyLH7abBHsNCf4k15fUksgfhtvPijAIvKQ3wlZxLr_Dg-f11ZsV4FQ33iWw.zmeich
@@ -461,7 +463,6 @@ http://205.235.6.29:8000/play/a0wl/index.m3u8
 #http://190.60.44.98:9000/play/a0xi/index.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 4 (Brazil)
-http://181.78.197.59:8000/play/a07n/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/match4-hu.png" tvg-id="match4-hu",Match4
 
@@ -516,7 +517,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 
 #EXTINF:0 group-title="Спорт",ESPN (Brazil)
-http://181.78.197.59:8000/play/a07z/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportitalia-solocalcio-it.png" tvg-id="sportitalia-solocalcio-it",Sportitalia Solocalcio
 
@@ -931,6 +931,18 @@ https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport1-slo.png" tvg-id="sport1-slo",Sport TV 1 (SI)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport2-slo.png" tvg-id="sport2-slo",Sport TV 2 (SI)
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",ČT sport Plus (CZ)
+https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/rtvs-sport-sk.png" tvg-id="rtvs-sport-sk",STVR Šport (SK)
+https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/CHDcfrT.png",XSport (UA)
+http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://kincsempark.hu/wp-content/uploads/2016/11/fejlec_logo_f-1.png",Lóverseny (HU)
+https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/ONKNOAp.png",KSA Sports 1
 
