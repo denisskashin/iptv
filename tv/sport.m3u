@@ -26,6 +26,7 @@ https://s9host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 #EXTINF:0 group-title="Автоспорт" tvg-logo="https://iptvx.one/picons/dazn-f1-es.png" tvg-id="dazn-f1-es",DAZN F1
 #http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=587361&extension=ts&play_token=4Pk6eafi5F
 #http://line.linktotv.eu:80/play/live.php?mac=00:1A:79:F1:B0:FD&stream=2068325&extension=ts&play_token=k92nLHzD0B
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 
 #EXTINF:0 group-title="Автоспорт",VIAPLAY F1
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=575525&extension=ts&play_token=EGOA9KLNQo
@@ -281,6 +282,12 @@ http://ru1.plist.link:3355/RNaoWLSkV5b72502/index.m3u8?token=ktSlluyLH7abBHsNCf4
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/Jop3Vip.png",Zona DAZN (IT)
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/dazn1-es.png" tvg-id="dazn1-es",DAZN 1 (ES)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/2rXsq2m.png",DAZN 3 (ES)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/digisport1.png" tvg-id="digisport1",Digi Sport 1
 http://92.83.151.161:8808/play/a041/index.m3u8
 
@@ -299,6 +306,7 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #http://190.7.19.206:8098/play/a0oz/index.m3u8
 #http://190.234.242.218:9000/play/a0ji/index.m3u8
 #http://190.60.44.98:9000/play/a0xe/index.m3u8
+#http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/espn2-us.png" tvg-id="espn2-us",ESPN 2
 http://200.10.30.241:8000/play/a01r/index.m3u8
@@ -306,6 +314,7 @@ http://200.10.30.241:8000/play/a01r/index.m3u8
 #http://181.119.215.61:8000/play/a05s/index.m3u8
 #http://190.7.19.206:8098/play/a0oy/index.m3u8
 #http://190.234.242.218:9000/play/a0jl/index.m3u8
+#http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport1.png" tvg-id="eurosport1",Eurosport 1
 http://90.183.52.46:4000/play/a06v/index.m3u8
@@ -326,6 +335,7 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="http://icon.ru-tv.site/icon/FOX%20SPORTS%202%20US.png",Fox Sports 2
 http://190.7.19.206:8098/play/a0p1/index.m3u8
+#http://23.237.104.27:8080/USA_FS1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tvplay-sports.png" tvg-id="tvplay-sports",Go3 Sport 1
 
@@ -339,7 +349,8 @@ http://190.7.19.206:8098/play/a0p1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/idman.png" tvg-id="idman",Idman
 
-#EXTINF:0 group-title="Спорт" tvg-logo="http://icon.ru-tv.site/icon/NFL%20Network%20HD%20US.png",NFL Network
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/nfl-network-us.png" tvg-id="nfl-network-us",NFL Network
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="http://icon.ru-tv.site/icon/ONE%202%20HD%20IL.png" tvg-id="one2-il",ONE 2 IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
@@ -511,7 +522,6 @@ http://190.7.19.206:8098/play/a0qm/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/TFXXcIB.png",MGG TV
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png",ON Sports
-http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png",ON Sports+
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
@@ -529,6 +539,7 @@ https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/espn-u-us.png" tvg-id="espn-u-us",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eleven-sports-3.png" tvg-id="eleven-sports-3",Eleven Sports 3
 
@@ -615,10 +626,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playl
 #EXTINF:0 group-title="Спорт",Claro Sports 1
 http://181.119.215.61:8000/play/a07o/index.m3u8
 #http://190.234.242.218:9000/play/a0j6/index.m3u8
+#http://170.244.209.30:8000/play/a024/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 2
 http://181.119.215.61:8000/play/a07p/index.m3u8
 #http://190.60.44.98:9000/play/a0x6/index.m3u8
+#http://170.244.209.30:8000/play/a025/index.m3u8
 
 #EXTINF:0 group-title="Спорт",Claro Sports 3
 http://181.119.215.61:8000/play/a07i/index.m3u8
@@ -683,6 +696,7 @@ https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/polsat-sport-pr2.png" tvg-id="polsat-sport-pr2",Polsat Sport Premium 2
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tvp-sport.png" tvg-id="tvp-sport",TVP Sport
+https://tvpi.bartek.lol/tvpsport.m3u8
 
 #EXTINF:0 group-title="Спорт",ESPN 7
 http://179.1.143.53:8000/play/a00g/index.m3u8
@@ -821,8 +835,10 @@ http://190.7.19.206:8098/play/a0mn/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sky-sport-arena-it.png" tvg-id="sky-sport-arena-it",Sky Sport Arena (IT)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/premier-sports-2-uk.png" tvg-id="premier-sports-2-uk",Premier Sports 2 (UK)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/premier-sports-1-uk.png" tvg-id="premier-sports-1-uk",Premier Sports 1 (UK)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/ms-sport-de.png" tvg-id="ms-sport-de",MS Sport (DE)
 
@@ -864,6 +880,9 @@ http://190.7.19.206:8098/play/a0mn/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/cbs-sports-network-us.png" tvg-id="cbs-sports-network-us",CBS Sports Network (US)
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/YPHrFU0.png",FanDuel TV (US)
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
+
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/msg-us.png" tvg-id="msg-us",MSG (US)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/bein-sports-1-tr.png" tvg-id="bein-sports-1-tr",beIN Sports 1 (TR)
@@ -886,8 +905,12 @@ http://27.124.71.27/beIN_Sports_3/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/s-sport-tr.png" tvg-id="s-sport-tr",S Sport (TR)
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/rmc-sport1-fr.png" tvg-id="rmc-sport1-fr",RMC Sport 1 (FR)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/rmc-sport2-fr.png" tvg-id="rmc-sport2-fr",RMC Sport 2 (FR)
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/canal-pl-foot-fr.png" tvg-id="canal-pl-foot-fr",Canal+ Foot (FR)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/v-sport-extra-se.png" tvg-id="v-sport-extra-se",V Sport Extra (SE)
 
@@ -965,17 +988,23 @@ http://200.50.155.180:8010/play/a0h0d/index.m3u8
 # Ziggo
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport1-nl.png" tvg-id="ziggo-sport1-nl",Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport2-nl.png" tvg-id="ziggo-sport2-nl",Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport3-nl.png" tvg-id="ziggo-sport3-nl",Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport4-nl.png" tvg-id="ziggo-sport4-nl",Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport5-nl.png" tvg-id="ziggo-sport5-nl",Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
 
 #EXTINF:0 group-title="Ziggo" tvg-logo="https://iptvx.one/picons/ziggo-sport6-nl.png" tvg-id="ziggo-sport6-nl",Sport 6
 http://ru1.plist.link:3355/RNaoWLSkV5b9475/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wVoH7BablWViMOA0keeGxhIsNqxwNK0LwSClrplIHjh.zmeich
+#http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
 
 # Футбол
 
@@ -996,6 +1025,8 @@ http://102.129.186.182:81/inter/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/okko-football.png" tvg-id="okko-football",Футбол
 
+
+http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/6554/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/q-sport-ext.png" tvg-id="q-sport-ext",Q League
 http://ru1.plist.link:3355/RNaoWLSkV5b220075/index.m3u8?token=ktSlluyLH7abBHsNCf4k139WrsJg_LOf3EkShTHnxqlAUwQBubFz4V-gLou1ZSEf.zmeich
