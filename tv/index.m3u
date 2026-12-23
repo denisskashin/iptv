@@ -262,10 +262,8 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="http://icon.ru-tv.site/icon/MTV%20DE.png" tvg-id="mtv-de",MTV
-#http://190.7.19.206:8098/play/a0mh/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/mtv-europe.png" tvg-id="mtv-europe",MTV Europe
-http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tvplay-svoyaigra.png" tvg-id="tvplay-svoyaigra",TVPlay Своя Игра
 
@@ -543,6 +541,7 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-id="rossia1",Россия 1
+http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sts.png" tvg-id="sts",СТС
@@ -601,23 +600,4 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvplay-6kadrov.png" tvg-id="tvplay-6kadrov",TVPlay 6 Кадров
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/skycam-100500.png" tvg-id="skycam-100500",SkyCam 100500
-
-
-
-# ── test ──────────────────────────────────────────
-# Added: 2026-12-22 14:28:52  (3 URLs in 2 channel group(s))
-# ───────────────────────────────────────────────────
-
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="test",Cinema One Global (720p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
-
-#EXTINF:0 tvg-name="FRESH Hits HD" tvg-id="no_epg_music" tvg-logo="http://epg.one/img2/6272.png" tvg-rec="0" group-title="test",FRESH Hits HD
-http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/18084/index.m3u8
-#http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/14138/index.m3u8
-#https://kisstv.siliconweb.com/kissfm/kisstv/chunks.m3u8
-#https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
-#https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
-#http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/18091/index.m3u8
-#http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/18092/index.m3u8
-#http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/18088/index.m3u8
 
