@@ -1381,6 +1381,10 @@ line.krishkaz.com
 freem3u.xyz
 antm.dynu.net
 tvpi.bartek.lol
+sktv-forwarders.7m.pl
+vod-c57.interspace.com
+www.youtube.com
+
 
 # --- blocked IPs ---
 70.39.201.210
@@ -2100,9 +2104,6 @@ http://38.210.3.64:8090/play/a0kl/index.m3u8
 http://45.184.109.10/live/69393eae6adbc65a68f942022362a202/1552.m3u8
 http://45.184.109.10/live/69393eae6adbc65a68f942022362a202/86.m3u8
 http://hls2.hd-tv.club/2_super/index.m3u8
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478599
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478617
-http://line.krishkaz.com:80/peterwanke/5f92dc/38222
 http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137368
 http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/137369
 http://tvlite.xyz:8080/sergioleandro561/3kxzchgwd74p/259698
@@ -2268,20 +2269,6 @@ http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
 
-
-# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
-# Добавлено проверкой. Строки без схемы — хосты целиком
-# (совпадение по подстроке), строки с http:// — точное
-# совпадение URL. Блок можно удалить целиком: чекер
-# просто проверит эти ссылки заново.
-
-# --- 2026-12-17 21:53 ---
-# отдельные ссылки (2):
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478571
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478578
-
-# --- 2026-12-18 09:11 ---
-# отдельные ссылки (6):
 http://190.7.19.206:8098/play/a0md/index.m3u8
 http://190.7.19.206:8098/play/a0nw/index.m3u8
 http://190.7.19.206:8098/play/a0pu/index.m3u8
@@ -2291,9 +2278,6 @@ https://streaming.alwaysdata.net/tudn.php
 
 # --- 2026-12-18 10:33 ---
 # отдельные ссылки (7):
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478506
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478567
-http://line.krishkaz.com:80/peterwanke/5f92dc/787678
 http://sub.bentv.xyz:8080/vzgh6qgece/qv798try64/438235
 http://sub.bentv.xyz:8080/vzgh6qgece/qv798try64/438238
 http://sub.bentv.xyz:8080/vzgh6qgece/qv798try64/781654
@@ -2321,20 +2305,15 @@ http://ce97dd7a.amazzin.pw/iptv/8q77zpl94t3ma32eadn9v35e/20158/index.m3u8
 # --- 2026-12-19 20:25 ---
 # отдельные ссылки (7):
 http://217.113.25.19:6333/play/a007/index.m3u8
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478507
-http://line.krishkaz.com:80/peterwanke/5f92dc/1478603
 http://ru1.plist.link:3355/rnaowlskv5b420077/index.m3u8?token=ktslluylh7abbhsncf4k16lizkjvhj3pzl9gqgthnlpkfy-kxmfnkr36slfz-2qw.zmeich
 http://tvlite.xyz:8080/sergioleandro561/anqwtklvbq/498933
 http://tvlite.xyz:8080/sergioleandro561/anqwtklvbq/498972
 https://ranapkz.site/ranapkx73/maxcdn9/play.php?id=902110
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478582
 
-# --- 2026-12-20 16:22 ---
-# хосты, где мертво всё (3):
 sktv-forwarders.7m.pl
 vod-c57.interspace.com
 www.youtube.com
-# отдельные ссылки (182):
+
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 http://151.236.247.171:8080/nova/index.m3u8
 http://152.89.62.111:8080/nxyaip3dnp/qgouvocpgv/222841
@@ -2561,3 +2540,16 @@ http://tvsen5.aynascope.net/willowhd/index.m3u8
 # --- 2026-12-25 15:01 ---
 # отдельные ссылки (1):
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
+
+# --- 2026-12-26 18:49 ---
+# хосты, где мертво всё (2):
+str2.tvcom.uz
+str5.tvcom.uz
+# отдельные ссылки (7):
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+http://177.10.184.60:8002/play/a006/index.m3u8
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+http://62.210.114.45:4321/stream/nickth/master.m3u8
+http://svln.li/anewz.m3u8
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
+https://operativmm.az/tvs/space/stream8/index.m3u8
