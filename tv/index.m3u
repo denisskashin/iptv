@@ -103,6 +103,8 @@ http://217.113.25.19:6333/play/a023/index.m3u8
 
 
 
+#EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/moskva-24.png" tvg-id="moskva-24",Москва 24
+
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/nastoiaschee-vremia.png" tvg-id="nastoyaschee-vremia",Настоящее время
 
 
@@ -191,23 +193,10 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tvplay-svoyaigra.png" tvg-id="tvplay-svoyaigra",TVPlay Своя Игра
 
-# Региональные
-
-#EXTINF:0 group-title="Региональные",11 канал
-http://85.234.33.64/stream/c11.m3u8
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/moskva-24.png" tvg-id="moskva-24",Москва 24
-
-
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/sankt-peterburg.png" tvg-id="sankt-peterburg",Санкт-Петербург
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/echotv.png" tvg-id="echotv",Эхо ТВ
-
-#EXTINF:0 group-title="Региональные",НСТВ
-http://185.249.173.133:3333/play/a09r/index.m3u8
-
 # Федеральные
+
+#EXTINF:0 group-title="Федеральные",11 канал
+http://85.234.33.64/stream/c11.m3u8
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/5kanal-ru.png" tvg-id="5kanal-ru",5 канал
 
@@ -220,6 +209,9 @@ http://217.113.25.19:6333/play/a046/index.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/mir.png" tvg-id="mir",Мир
 
 
+
+#EXTINF:0 group-title="Федеральные",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/ntv.png" tvg-id="ntv",НТВ
 http://217.113.25.19:6333/play/a045/index.m3u8
@@ -241,6 +233,8 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 
 
+#EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sankt-peterburg.png" tvg-id="sankt-peterburg",Санкт-Петербург
+
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sts.png" tvg-id="sts",СТС
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/subbota.png" tvg-id="super",Суббота!
@@ -249,6 +243,8 @@ http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/tnt.png" tvg-id="tnt",ТНТ
+
+#EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/echotv.png" tvg-id="echotv",Эхо ТВ
 
 # Юмор
 
