@@ -58,15 +58,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 
 # Единоборства
 
-#EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/box-tv.png" tvg-id="box-tv",Бокс ТВ
-http://ru1.plist.link:3355/RNaoWLSkV5b1037/index.m3u8?token=ktSlluyLH7abBHsNCf4k11RxRRLnoLiTklutmdchWxNXCVazMm6jTWULgAYIOahQ.zmeich
-http://217.113.25.19:6333/play/a03h/index.m3u8
-http://217.113.25.19:6333/play/a00t/index.m3u8
-
 #EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/poedinok.png" tvg-id="poedinok",Поединок
-
-#EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/ufc.png" tvg-id="ufc",Удар
-http://ru1.plist.link:3355/RNaoWLSkV5b820068/index.m3u8?token=ktSlluyLH7abBHsNCf4k18GStlFKbEmaSY3CoFdGmOIKcngdmnZO5KUbP795Spuh.zmeich
 
 #EXTINF:0 group-title="Единоборства" tvg-logo="https://iptvx.one/picons/prime-fight.png" tvg-id="prime-fight",Prime Fight
 
@@ -85,9 +77,6 @@ http://ru1.plist.link:3355/RNaoWLSkV5b7057/index.m3u8?token=ktSlluyLH7abBHsNCf4k
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-arena.png" tvg-id="match-arena",Арена
 http://ru1.plist.link:3355/RNaoWLSkV5b9055/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wckViOU2KhWa5eZQ1Fs3hlsEVy-Bjdo-XntUTV52bDq.zmeich
-
-#EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-boec.png" tvg-id="match-boets",Боец
-http://ru1.plist.link:3355/RNaoWLSkV5b6036/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_h-4nDquinpDueLvG1LglPH9wqfI0rrTk2lX7eMHy8J.zmeich
 
 #EXTINF:0 group-title="Матч!" tvg-logo="https://iptvx.one/picons/match-igra.png" tvg-id="match-igra",Игра
 http://ru1.plist.link:3355/RNaoWLSkV5b5056/index.m3u8?token=ktSlluyLH7abBHsNCf4k14pUfk8i__viyxP6yVUpAUzfWn9QSvcPx976kFsFtMHs.zmeich
@@ -161,11 +150,6 @@ http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 #http://ru1.plist.link:3355/RNaoWLSkV5b220043/index.m3u8?token=ktSlluyLH7abBHsNCf4k14spucS-WV7oaESNAkXVBZznihHUeSI3gEUPYA3Uvd5_.zmeich
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/megogo-sport.png" tvg-id="megogo-sport",Megogo Спорт
-
-#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/more-than-sport-de.png" tvg-id="more-than-sport-de",More Than Sports TV
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#http://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw3/chunks.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/nova-sport.png" tvg-id="nova-sport",Nova Sport
 
@@ -690,20 +674,11 @@ http://190.7.19.206:8098/play/a0ls/index.m3u8
 #EXTINF:0 group-title="Спорт",ESPN BRASIL 4
 http://46.151.196.223:14450
 
-#EXTINF:0 group-title="Спорт" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4CE5A5DE-CDEC-460A-B520-C37E1ABB1813/3-1x1.png",Locked On Sports Today
-https://s9host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/dist/localnow/722/hls/master/playlist.m3u8?ads.cdnhost=s9host4.localnow.api.cms.amdvids.com&ads.playbackid=4CE5A5DE-CDEC-460A-B520-C37E1ABB1813&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=4CE5A5DE-CDEC-460A-B520-C37E1ABB1813&ads.n4=content_name&ads.v4=Locked%20On%20Sports%20Today&ads.n21=ua&ads.v21=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n22=channel_brand_id&ads.v22=AMDB013555&ads.n23=app_version&ads.v23=0.0.0&ads.n24=h&ads.v24=1080&ads.n25=channel_title&ads.v25=Locked%20On%20Sports%20Today&ads.n26=pos&ads.v26=midroll&ads.n27=dnt&ads.v27=&ads.n28=gpp&ads.v28=&ads.n29=channel_ext_id&ads.v29=&ads.n30=app_bundle&ads.v30=&ads.n31=channel_company_id&ads.v31=AMDP500555&ads.n32=device_model&ads.v32=&ads.n33=device_type&ads.v33=&ads.n34=content_provider&ads.v34=locked-on-sports-today&ads.n35=app_name&ads.v35=&ads.n36=content_livestream&ads.v36=1&ads.n37=us_privacy&ads.v37=1YNY&ads.n38=channel_language&ads.v38=en&ads.n39=channel_rating&ads.v39=TV-PG&ads.n40=w&ads.v40=1920&ads.n41=did&ads.v41=&ads.n42=channel_corp&ads.v42=Tegna%20INC&ads.n43=channel_id&ads.v43=4CE5A5DE-CDEC-460A-B520-C37E1ABB1813&ads.n44=content_custom_2_param&ads.v44=AMDB013555&ads.n45=content_custom_3_param&ads.v45=channel&ads.n46=ifa_type&ads.v46=&ads.n47=url&ads.v47=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n48=device_make&ads.v48=&ads.n49=app_store_url&ads.v49=&ads.n50=content_custom_1_param&ads.v50=4CE5A5DE-CDEC-460A-B520-C37E1ABB1813&ads.n51=channel_genre&ads.v51=Sports&ads.n52=gpp_sid&ads.v52=&ads.n53=network_name&ads.v53=locked-on-sports-today&ads.n54=channel_name&ads.v54=Locked%20On%20Sports%20Today&ads.n55=ip&ads.v55=195.179.200.80&ads.n56=cust_devicename&ads.v56=desktop_web&ads.n57=content_producer_name&ads.v57=Tegna%20INC&ads.n58=content_type&ads.v58=channel
-
 #EXTINF:0 group-title="Спорт",ESPN BRASIL 5
 http://46.151.196.223:14456
 
-#EXTINF:0 group-title="Спорт" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AF8A0869-F746-4CC3-8254-CD48E24F4F70/3-1x1.png",Locked On Sports Atlanta
-https://s9host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/dist/localnow/629/hls/master/playlist.m3u8?ads.cdnhost=s9host4.localnow.api.cms.amdvids.com&ads.playbackid=AF8A0869-F746-4CC3-8254-CD48E24F4F70&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=AF8A0869-F746-4CC3-8254-CD48E24F4F70&ads.n4=content_name&ads.v4=Locked%20On%20Sports%20Atlanta&ads.n21=channel_genre&ads.v21=Sports&ads.n22=device_type&ads.v22=&ads.n23=channel_language&ads.v23=en&ads.n24=channel_corp&ads.v24=Tegna%20INC&ads.n25=content_producer_name&ads.v25=Tegna%20INC&ads.n26=dnt&ads.v26=&ads.n27=ip&ads.v27=195.179.200.80&ads.n28=content_custom_1_param&ads.v28=AF8A0869-F746-4CC3-8254-CD48E24F4F70&ads.n29=content_livestream&ads.v29=1&ads.n30=gpp_sid&ads.v30=&ads.n31=gpp&ads.v31=&ads.n32=app_store_url&ads.v32=&ads.n33=channel_ext_id&ads.v33=&ads.n34=channel_company_id&ads.v34=AMDP500555&ads.n35=app_version&ads.v35=0.0.0&ads.n36=content_custom_2_param&ads.v36=AMDB013550&ads.n37=ua&ads.v37=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n38=h&ads.v38=1080&ads.n39=cust_devicename&ads.v39=desktop_web&ads.n40=content_provider&ads.v40=locked-on-sports-atlanta&ads.n41=app_bundle&ads.v41=&ads.n42=channel_id&ads.v42=AF8A0869-F746-4CC3-8254-CD48E24F4F70&ads.n43=url&ads.v43=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n44=device_model&ads.v44=&ads.n45=us_privacy&ads.v45=1YNY&ads.n46=channel_name&ads.v46=Locked%20On%20Sports%20Atlanta&ads.n47=pos&ads.v47=midroll&ads.n48=channel_rating&ads.v48=TV-PG&ads.n49=w&ads.v49=1920&ads.n50=channel_brand_id&ads.v50=AMDB013550&ads.n51=channel_title&ads.v51=Locked%20On%20Sports%20Atlanta&ads.n52=device_make&ads.v52=&ads.n53=content_type&ads.v53=channel&ads.n54=content_custom_3_param&ads.v54=channel&ads.n55=app_name&ads.v55=&ads.n56=ifa_type&ads.v56=&ads.n57=network_name&ads.v57=locked-on-sports-atlanta&ads.n58=did&ads.v58=
-
 #EXTINF:0 group-title="Спорт" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D/3-1x1.png",World of Freesports
 https://s7host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config9/playlist.m3u8?ads.cdnhost=s7host5.localnow.api.cms.amdvids.com&ads.playbackid=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n4=content_name&ads.v4=EPG%20%7C%20World%20of%20Freesports&ads.n21=network_name&ads.v21=world-of-free-sports-international&ads.n22=cust_devicename&ads.v22=desktop_web&ads.n23=gpp_sid&ads.v23=&ads.n24=channel_genre&ads.v24=Sports&ads.n25=app_name&ads.v25=&ads.n26=channel_id&ads.v26=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n27=channel_rating&ads.v27=TV-PG&ads.n28=channel_language&ads.v28=en&ads.n29=channel_corp&ads.v29=Mainstream%20Media%20AG&ads.n30=channel_name&ads.v30=EPG%20%20World%20of%20Freesports&ads.n31=content_custom_1_param&ads.v31=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n32=device_make&ads.v32=&ads.n33=channel_company_id&ads.v33=AMDP500497&ads.n34=did&ads.v34=&ads.n35=channel_brand_id&ads.v35=AMDB013343&ads.n36=ua&ads.v36=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n37=h&ads.v37=1080&ads.n38=url&ads.v38=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n39=device_type&ads.v39=&ads.n40=content_livestream&ads.v40=1&ads.n41=content_provider&ads.v41=world-of-free-sports-international&ads.n42=channel_ext_id&ads.v42=&ads.n43=app_version&ads.v43=0.0.0&ads.n44=content_producer_name&ads.v44=Mainstream%20Media%20AG&ads.n45=content_custom_2_param&ads.v45=AMDB013343&ads.n46=ip&ads.v46=195.179.200.80&ads.n47=gpp&ads.v47=&ads.n48=pos&ads.v48=midroll&ads.n49=us_privacy&ads.v49=1YNY&ads.n50=app_store_url&ads.v50=&ads.n51=ifa_type&ads.v51=&ads.n52=dnt&ads.v52=&ads.n53=content_custom_3_param&ads.v53=channel&ads.n54=w&ads.v54=1920&ads.n55=channel_title&ads.v55=EPG%20%20World%20of%20Freesports&ads.n56=app_bundle&ads.v56=&ads.n57=device_model&ads.v57=&ads.n58=content_type&ads.v58=channel
-
-#EXTINF:0 group-title="Спорт" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0809C39C-DE1C-464C-ACA0-87DF90E1DD17/3-1x1.png",Locked On Sports Los Angeles
-https://s9host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/dist/localnow/631/hls/master/playlist.m3u8?ads.cdnhost=s9host4.localnow.api.cms.amdvids.com&ads.playbackid=0809C39C-DE1C-464C-ACA0-87DF90E1DD17&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=0809C39C-DE1C-464C-ACA0-87DF90E1DD17&ads.n4=content_name&ads.v4=Locked%20On%20Sports%20Los%20Angeles&ads.n21=channel_genre&ads.v21=Sports&ads.n22=content_type&ads.v22=channel&ads.n23=us_privacy&ads.v23=1YNY&ads.n24=content_custom_1_param&ads.v24=0809C39C-DE1C-464C-ACA0-87DF90E1DD17&ads.n25=channel_name&ads.v25=Locked%20On%20Sports%20Los%20Angeles&ads.n26=device_type&ads.v26=&ads.n27=channel_id&ads.v27=0809C39C-DE1C-464C-ACA0-87DF90E1DD17&ads.n28=content_livestream&ads.v28=1&ads.n29=device_make&ads.v29=&ads.n30=app_name&ads.v30=&ads.n31=channel_rating&ads.v31=TV-PG&ads.n32=app_store_url&ads.v32=&ads.n33=content_custom_3_param&ads.v33=channel&ads.n34=network_name&ads.v34=locked-on-sports-los-angeles&ads.n35=content_provider&ads.v35=locked-on-sports-los-angeles&ads.n36=channel_ext_id&ads.v36=&ads.n37=gpp_sid&ads.v37=&ads.n38=ua&ads.v38=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n39=h&ads.v39=1080&ads.n40=channel_language&ads.v40=en&ads.n41=gpp&ads.v41=&ads.n42=ip&ads.v42=195.179.200.80&ads.n43=did&ads.v43=&ads.n44=device_model&ads.v44=&ads.n45=app_bundle&ads.v45=&ads.n46=cust_devicename&ads.v46=desktop_web&ads.n47=channel_brand_id&ads.v47=AMDB013553&ads.n48=dnt&ads.v48=&ads.n49=ifa_type&ads.v49=&ads.n50=app_version&ads.v50=0.0.0&ads.n51=channel_company_id&ads.v51=AMDP500555&ads.n52=pos&ads.v52=midroll&ads.n53=channel_corp&ads.v53=Tegna%20INC&ads.n54=w&ads.v54=1920&ads.n55=channel_title&ads.v55=Locked%20On%20Sports%20Los%20Angeles&ads.n56=content_producer_name&ads.v56=Tegna%20INC&ads.n57=content_custom_2_param&ads.v57=AMDB013553&ads.n58=url&ads.v58=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal
 
 #EXTINF:0 group-title="Спорт",DeporTV
 
@@ -838,9 +813,6 @@ http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/cbs-sports-network-us.png" tvg-id="cbs-sports-network-us",CBS Sports Network (US)
 http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
-
-#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/YPHrFU0.png",FanDuel TV (US)
-http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/msg-us.png" tvg-id="msg-us",MSG (US)
 
@@ -1202,15 +1174,8 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/russky-ekstrim.png" tvg-id="russky-ekstrim",Русский Экстрим
 
 
-#EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/extreme-sports.png" tvg-id="extreme-sports",Extreme Sports
-http://217.113.25.19:6333/play/a019/index.m3u8
-
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/russian-extreme-uhd.png" tvg-id="russian-extreme-uhd",Russian Extreme Ultra
 #http://ru1.plist.link:3355/RNaoWLSkV5b6378/index.m3u8?token=RnB2Bv92G9VHcaJG_xDsy6zY00c50sf0058s9lzpXszVW_NghYgEl61RbUgorVKa.zmeich
 #http://tv.ott.pp.ru/85c377fea16afe752aba5691e3c0a/video.m3u8?token=88ye8zibkt
 
 #EXTINF:0 group-title="Экстрим" tvg-logo="https://iptvx.one/picons/trace-sport-stars.png" tvg-id="trace-sport-stars",Trace Sport Stars
-
-#EXTINF:0 group-title="Экстрим",Danger TV
-https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
-
