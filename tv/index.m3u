@@ -137,11 +137,6 @@ http://217.113.25.19:6333/play/a00k/index.m3u8
 http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 #http://stream.novouralsk-news.ru/echotv24/live.m3u8
 
-#EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/cctv-ru.png" tvg-id="cctv-ru",CGTN Русский
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#http://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rtvi.png" tvg-id="rtvi",RTVi
 
 
@@ -212,8 +207,6 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 
 # Региональные
 
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/10kanal-novokuzneck.png" tvg-id="10kanal-novokuzneck",10 канал
-
 http://192.162.37.3:8000/play/a005/index.m3u8
 #http://rmhkuzbass.ru:8082/10kanal/10kanal_720/playlist.m3u8
 #http://rmhkuzbass.ru:8082/10kanal/10kanal_720/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
@@ -229,10 +222,6 @@ http://85.234.33.64/stream/c11.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/7kanal-krasnoyarsk.png" tvg-id="7kanal-krasnoyarsk",7 канал
 
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/8kanal-krasnoyarsk.png" tvg-id="8kanal-krasnoyarsk",8 канал (Красноярский край)
-http://185.91.179.12/perviy_molodeginyi_3100kb.m3u8
-#http://185.91.179.12/8kanal/vintera/playlist.m3u8
-
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/abakan24.png" tvg-id="abakan24",Абакан 24
 
 
@@ -241,25 +230,6 @@ http://185.91.179.12/perviy_molodeginyi_3100kb.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/aris24.png" tvg-id="aris24",Арис 24
 
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/astraxan24.png" tvg-id="astraxan24",Астрахань 24
-https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.ts.m3u8
-#https://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.ts.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/index.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/index.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/index.m3u8
-#http://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8
-#https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8?checkedby:iptvcat.com
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/astrahan-live.png" tvg-id="astrahan-live",Астрахань Live
-http://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v3a1/mono.ts.m3u8
-#http://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v1a1/mono.ts.m3u8
-#http://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v1a1/index.m3u8
-#https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/afontovo-kr.png" tvg-id="afontovo-kr",Афонтово
 
@@ -308,10 +278,6 @@ https://variant33.ru/direct/live/site/playlist600k.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/krym24.png" tvg-id="krym24",Крым 24
 
-
-#EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/kuzbas1.png" tvg-id="kuzbas1",Кузбасс Первый (Кемерово)
-http://rmhkuzbass.ru:8082/10kanal/k24/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
-#http://rmhkuzbass.ru:8082/10kanal/k24/playlist.m3u8
 
 #EXTINF:0 group-title="Региональные" tvg-logo="https://iptvx.one/picons/kuraj.png" tvg-id="kuraj",Курай ТВ (Уфа)
 
