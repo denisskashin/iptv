@@ -57,18 +57,31 @@ http://media1.skifnet.by/voentv/index.m3u8
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/domashny-int.png" tvg-id="domashny-int",Домашний International
 
+http://91.205.196.18:8000/play/a037
+
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/ntv-mir.png" tvg-id="ntv-mir",НТВ Мир
 http://217.113.25.19:6333/play/a03p/index.m3u8
+#http://91.205.196.18:8000/play/a03b
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/pervy-kanal-eu.png" tvg-id="pervy-kanal-eu",Первый канал Европа
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/rtr-planeta.png" tvg-id="rtr-planeta-eu",РТР-Планета
 
+http://91.205.196.18:8000/play/a00c
+
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/sts-int.png" tvg-id="sts-int",СТС International
+
+http://91.205.196.18:8000/play/a036
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/tvci.png" tvg-id="tvci",ТВ Центр International
 
 #EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/tnt-int-eu.png" tvg-id="tnt-int-eu",ТНТ International
+
+#EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/piaty-int.png" tvg-id="piaty-int",Пятый International
+http://91.205.196.18:8000/play/a039
+
+#EXTINF:0 group-title="Международные версии" tvg-logo="https://iptvx.one/picons/rentv-int.png" tvg-id="rentv-int",Рен ТВ International
+http://91.205.196.18:8000/play/a038
 
 # Новости и политика
 
@@ -100,6 +113,7 @@ http://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1.m3u8
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/mir24.png" tvg-id="mir-24",Мир 24
 http://217.113.25.19:6333/play/a023/index.m3u8
+#http://91.205.196.18:8000/play/a011
 
 
 
@@ -110,14 +124,18 @@ http://217.113.25.19:6333/play/a023/index.m3u8
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/ntv-pravo.png" tvg-id="ntv-pravo",НТВ Право
 http://217.113.25.19:6333/play/a03n/index.m3u8
+#http://91.205.196.18:8000/play/a02f
 
 
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rbk.png" tvg-id="rbk",РБК
 http://217.113.25.19:6333/play/a00k/index.m3u8
+#http://91.205.196.18:8000/play/a010
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/rossia-24.png" tvg-id="rossia-24",Россия 24
 
+
+http://91.205.196.18:8000/play/a013
 
 #EXTINF:0 group-title="Новости и политика" tvg-logo="https://iptvx.one/picons/solovjinypomiot.png" tvg-id="solovjinypomiot",Соловьев.Live
 
@@ -143,11 +161,15 @@ http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/piatnica.png" tvg-id="piatnica",Пятница!
 
+http://91.205.196.18:8000/play/a01a
+
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/solnce.png" tvg-id="solnce",Солнце
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tayna.png" tvg-id="tayna",Тайна
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-ru.png" tvg-id="tv3-ru",ТВ3
+
+http://91.205.196.18:8000/play/a02p
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-int.png" tvg-id="tv3-int",ТВ3 International
 
@@ -185,8 +207,11 @@ http://85.234.33.64/stream/c11.m3u8
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/5kanal-ru.png" tvg-id="5kanal-ru",5 канал
 
 
+http://91.205.196.18:8000/play/a01c
+
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/zvezda.png" tvg-id="zvezda",Звезда
 http://217.113.25.19:6333/play/a046/index.m3u8
+#http://91.205.196.18:8000/play/a01h
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/zvezda-plus.png" tvg-id="zvezda-plus",Звезда Плюс
 
@@ -194,11 +219,14 @@ http://217.113.25.19:6333/play/a046/index.m3u8
 
 
 
+http://91.205.196.18:8000/play/a012
+
 #EXTINF:0 group-title="Федеральные",НСТВ
 http://185.249.173.133:3333/play/a09r/index.m3u8
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/ntv.png" tvg-id="ntv",НТВ
 http://217.113.25.19:6333/play/a045/index.m3u8
+#http://91.205.196.18:8000/play/a015
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/otr.png" tvg-id="otr",ОТР
 
@@ -208,10 +236,15 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 
 
 
+http://91.205.196.18:8000/play/a014
+#http://91.205.196.18:8000/play/a03c
+
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/prnk-tv.png" tvg-id="prnk-tv",Первый Российский Национальный Канал HD
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/rentv.png" tvg-id="rentv",Рен ТВ
 
+
+http://91.205.196.18:8000/play/a016
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-id="rossia1",Россия 1
 
@@ -220,12 +253,18 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/sts.png" tvg-id="sts",СТС
 
+http://91.205.196.18:8000/play/a019
+
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/subbota.png" tvg-id="super",Суббота!
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/tvcentr.png" tvg-id="tvcentr",ТВ Центр
 
 
+http://91.205.196.18:8000/play/a01g
+
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/tnt.png" tvg-id="tnt",ТНТ
+
+http://91.205.196.18:8000/play/a017
 
 #EXTINF:0 group-title="Федеральные" tvg-logo="https://iptvx.one/picons/echotv.png" tvg-id="echotv",Эхо ТВ
 
@@ -236,6 +275,8 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/perec-int.png" tvg-id="perec-int",Перец
 
+
+http://91.205.196.18:8000/play/a01d
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/sarafan.png" tvg-id="sarafan",Сарафан
 http://217.113.25.19:6333/play/a03c/index.m3u8
@@ -250,7 +291,11 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tnt4.png" tvg-id="tnt4",ТНТ4
 
+http://91.205.196.18:8000/play/a018
+
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/che.png" tvg-id="che",ЧЕ
+
+http://91.205.196.18:8000/play/a01e
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/raz1.png" tvg-id="raz1",RAZ 1
 

@@ -1877,6 +1877,7 @@ edge02.cdn.omxx.net
 46.244.99.71
 205.235.6.29
 181.78.12.119
+185.121.1.163
 
 # --- blocked URLs ---
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
@@ -1931,7 +1932,6 @@ https://cdn.universmotri.ru/live/smil:univer.smil/chunklist_w720990141_b3628000_
 https://cdn.universmotri.ru/live/smil:univer.smil/chunklist_w911267907_b3628000_slru.m3u8
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 
-http://185.121.1.163:8083/kinouzhas/index.m3u
 http://192.162.37.3:8000/play/a00m/index.m3u8
 http://212.233.98.62/okino-tv/index.m3u8
 
@@ -2161,7 +2161,6 @@ pubgfc.teleosmedia.com
 wurljansonmedia.global.transmit.live
 edge-fast3.evrideo.tv/bfdbb576
 gerenciar.vivatele.com:80/viva_padrao/viva2384/63
-185.121.1.163:8083/Kinoteatr/
 ads.playbackid=600378AB-319C-4603-AA65-DD647279C634
 # ход 79 (2026-12-25): не на русском, не спорт (свалка test)
 http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
@@ -2454,3 +2453,18 @@ http://62.210.114.45:4321/stream/nickth/master.m3u8
 http://svln.li/anewz.m3u8
 https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 https://operativmm.az/tvs/space/stream8/index.m3u8
+
+
+# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
+# Добавлено проверкой. Строки без схемы — хосты целиком
+# (совпадение по подстроке), строки с http:// — точное
+# совпадение URL. Блок можно удалить целиком: чекер
+# просто проверит эти ссылки заново.
+
+# --- 2026-12-29 10:53 ---
+# отдельные ссылки (5):
+http://95.141.36.9:8080/stream/170/index.m3u8
+http://ru1.plist.link:3355/rnaowlskv5b820030/index.m3u8?token=ktslluylh7abbhsncf4k18roxfkaenyvqfqevgha8yvwgmgd6fv8p6llr0qauy-t.zmeich
+https://cdn4.mjunoon.tv:8087/streamtest/108m/chunks.m3u8
+https://movies.ctbperth.net.au/hls/stream.m3u8
+https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
