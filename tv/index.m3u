@@ -132,9 +132,6 @@ http://91.205.196.18:8000/play/a013
 http://176.100.46.245:90/red/index.m3u8
 #http://178.124.152.238:8088/sony
 
-#EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/8kanal-eu.png" tvg-id="8kanal-eu",8tv
-http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
-
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/bolshoj-efir.png" tvg-id="bolshoj-efir",Большой эфир
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/nasha-tema.png" tvg-id="nasha-tema",Наша тема
@@ -150,8 +147,6 @@ http://91.205.196.18:8000/play/a01a
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-ru.png" tvg-id="tv3-ru",ТВ3
 http://91.205.196.18:8000/play/a02p
-
-#EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tv3-int.png" tvg-id="tv3-int",ТВ3 International
 
 #EXTINF:0 group-title="Развлекательные" tvg-logo="https://iptvx.one/picons/tvoyo-tv-hd.png" tvg-id="tvoyo-tv-hd",Твоё ТВ
 http://tvoetv.space:8080/tvoetv/index.m3u8
@@ -234,20 +229,6 @@ http://91.205.196.18:8000/play/a017
 # Юмор
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/2na2.png" tvg-id="2na2",2x2
-
-#EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/perec-int.png" tvg-id="perec-int",Перец
-http://91.205.196.18:8000/play/a01d
-
-#EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/sarafan.png" tvg-id="sarafan",Сарафан
-http://217.113.25.19:6333/play/a03c/index.m3u8
-
-#EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tvoetv-humor.png" tvg-id="tvoetv-humor",Твоё ТВ Юмор
-http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#http://tvoetv.space:8080/tvoetv_humor/video.m3u8
-#https://tvoetv.space/tvoetv_humor/index.m3u8
-#https://tvoetv.space/tvoetv_humor/video.m3u8
-#http://tvoetv.space:8080/tvoetv_humor/tracks-v1a1/mono.m3u8
-#http://84.38.180.145:8080/tvoetv_humor/index.m3u8
 
 #EXTINF:0 group-title="Юмор" tvg-logo="https://iptvx.one/picons/tnt4.png" tvg-id="tnt4",ТНТ4
 http://91.205.196.18:8000/play/a018
