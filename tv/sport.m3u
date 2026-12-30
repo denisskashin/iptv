@@ -104,7 +104,6 @@ http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eleven-sports-1.png" tvg-id="eleven-sports-1",Eleven Sports 1
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/max-sport-1.png" tvg-id="max-sport-1",Max Sport 1
-#http://ru1.plist.link:3355/RNaoWLSkV5b820030/index.m3u8?token=ktSlluyLH7abBHsNCf4k18rOxfKaEnYvQfQevGHa8YVWGMGd6Fv8p6LLR0QAuY-t.zmeich
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/max-sport-2.png" tvg-id="max-sport-2",Max Sport 2
 
@@ -131,6 +130,7 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v5a1/index.m3u8
 #http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v4a1/mono.m3u8
 #http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8
+#http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/voleybol.png" tvg-id="voleybol",Волейбол
 http://ru1.plist.link:3355/RNaoWLSkV5b620065/index.m3u8?token=ktSlluyLH7abBHsNCf4k19P8Tdbxe_1nQ9NrDEu_qq60wVfSB13oXKzUAi9A0Zt2.zmeich
@@ -223,12 +223,14 @@ http://181.119.215.61:8000/play/a05r/index.m3u8
 #http://190.234.242.218:9000/play/a0ji/index.m3u8
 #http://190.60.44.98:9000/play/a0xe/index.m3u8
 #http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#http://187.5.18.102:8000/play/a008
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/espn2-us.png" tvg-id="espn2-us",ESPN 2
 http://200.10.30.241:8000/play/a01r/index.m3u8
 #http://181.119.215.61:8000/play/a05s/index.m3u8
 #http://190.234.242.218:9000/play/a0jl/index.m3u8
 #http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#http://187.5.18.102:8000/play/a009
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/eurosport1.png" tvg-id="eurosport1",Eurosport 1
 http://90.183.52.46:4000/play/a06v/index.m3u8
@@ -530,23 +532,27 @@ http://181.119.215.61:8000/play/a05x/index.m3u8
 #http://190.234.242.218:9000/play/a0gv/index.m3u8
 #http://190.60.44.98:9000/play/a0y3/index.m3u8
 #http://38.250.174.39:8199/play/a03i/index.m3u8
+#http://187.5.18.102:8000/play/a03e
 
 #EXTINF:0 group-title="Спорт",ESPN 3
 http://181.119.215.61:8000/play/a05t/index.m3u8
 #http://190.234.242.218:9000/play/a0fq/index.m3u8
 #http://190.60.44.98:9000/play/a0vy/index.m3u8
 #http://38.250.174.39:8199/play/a01l/index.m3u8
+#http://187.5.18.102:8000/play/a040
 
 #EXTINF:0 group-title="Спорт",ESPN 5
 http://181.119.215.61:8000/play/a05y/index.m3u8
 #http://190.234.242.218:9000/play/a0fh/index.m3u8
 #http://190.60.44.98:9000/play/a0vm/index.m3u8
+#http://187.5.18.102:8000/play/a03f
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",ESPN 6
 http://181.119.215.61:8000/play/a05u/index.m3u8
 #http://38.250.174.39:8199/play/a01a/index.m3u8
 #http://190.234.242.218:9000/play/a0fb/index.m3u8
 #http://190.60.44.98:9000/play/a0vf/index.m3u8
+#http://187.5.18.102:8000/play/a00v
 
 #EXTINF:0 group-title="Спорт",TUDN
 http://181.119.215.61:8000/play/a07v/index.m3u8
@@ -911,6 +917,17 @@ https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/9FCjq5E.png",Videoland Sports (TW)
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-sports-br.png" tvg-id="São.Paulo/SP..Band.Sports.br",Band Sports (BR)
+http://187.5.18.102:8000/play/a03g
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sportv-br.png" tvg-id="São.Paulo/SP..SporTV.br",SporTV (BR)
+http://187.5.18.102:8000/play/a01b
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sportv2-br.png" tvg-id="São.Paulo/SP..SporTV.2.br",SporTV 2 (BR)
+http://187.5.18.102:8000/play/a01a
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sportv3-br.png" tvg-id="São.Paulo/SP..SporTV.3..br",SporTV 3 (BR)
+http://187.5.18.102:8000/play/a021
 
 # Ziggo
 
@@ -1012,6 +1029,33 @@ http://181.119.215.61:8000/play/a07q/index.m3u8
 #EXTINF:0 group-title="Футбол" tvg-logo="https://i.imgur.com/oxHaNOZ.png",Zvezda TV (RS)
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",Fox+ Premier Liga
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.Clubes.br",Premiere Clubes (BR)
+http://187.5.18.102:8000/play/a00b
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.2.br",Premiere 2 (BR)
+http://187.5.18.102:8000/play/a00c
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.3.br",Premiere 3 (BR)
+http://187.5.18.102:8000/play/a01c
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.4.br",Premiere 4 (BR)
+http://187.5.18.102:8000/play/a00r
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.5.br",Premiere 5 (BR)
+http://187.5.18.102:8000/play/a00s
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.6.br",Premiere 6 (BR)
+http://187.5.18.102:8000/play/a03l
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/premiere-br.png" tvg-id="São.Paulo/SP..Premiere.7.br",Premiere 7 (BR)
+http://187.5.18.102:8000/play/a03m
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/paramount-plus-us.png",Paramount+ 4 (BR)
+http://187.5.18.102:8000/play/a02s
+
+#EXTINF:0 group-title="Футбол" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sportynet-ng-br.png",SportyNet+ 1 (BR)
+http://187.5.18.102:8000/play/a041
 
 # Хоккей
 
