@@ -288,7 +288,6 @@ http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/prima-sport-5.png" tvg-id="prima-sport-5",Prima Sport 5
 
 #EXTINF:0 group-title="Спорт" tvg-logo="http://icon.ru-tv.site/icon/Q%20Arena%20HD%20KZ.png" tvg-id="qsport-kz",Q Arena
-#http://ru1.plist.link:3355/RNaoWLSkV5b520076/index.m3u8?token=ktSlluyLH7abBHsNCf4k1yGTZonRrsnvMcsPPKBxVIPBzHok8VMy2u5iwb048Irn.zmeich
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/kazsport.png" tvg-id="kazsport",Qazsport
 #http://ru1.plist.link:3355/RNaoWLSkV5b0474/index.m3u8?token=ktSlluyLH7abBHsNCf4k15Zd2lIgmc2p1XsaSdo3CQZnOBidjewWXUyZVjJ5Z-VG.zmeich
@@ -298,7 +297,6 @@ http://185.249.173.133:3333/play/a03j/index.m3u8
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/setanta-kz.png" tvg-id="setanta-kz",Setanta Qazaqstan
-#http://ru1.plist.link:3355/RNaoWLSkV5b020071/index.m3u8?token=ktSlluyLH7abBHsNCf4k15fUksgfhtvPijAIvKQ3wlZxLr_Dg-f11ZsV4FQ33iWw.zmeich
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sky-sport-hd1.png" tvg-id="sky-sport-hd1",Sky Sport 1
 
@@ -585,10 +583,11 @@ https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tvp-sport.png" tvg-id="tvp-sport",TVP Sport
 
-#EXTINF:0 group-title="Спорт",ESPN 7
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-7-lam.png" tvg-id="ESPN.7.HD.co",ESPN 7
 http://179.1.143.53:8000/play/a00g/index.m3u8
 #http://190.234.242.218:9000/play/a0go/index.m3u8
 #http://190.60.44.98:9000/play/a0xw/index.m3u8
+#http://190.60.32.178:8178/play/a0hs/index.m3u8
 
 #EXTINF:0 group-title="Спорт",DSports
 #http://190.234.242.218:9000/play/a09d/index.m3u8
@@ -809,9 +808,18 @@ https://s7host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/canal-pl-foot-fr.png" tvg-id="canal-pl-foot-fr",Canal+ Foot (FR)
 
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/canal-pl-sport-cz.png" tvg-id="canal-pl-sport-cz",Canal+ Sport (CZ)
+http://176.65.153.99:3001/play/a015/index.m3u8
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/canal-pl-sport2-cz.png" tvg-id="canal-pl-sport2-cz",Canal+ Sport 2 (CZ)
+http://176.65.153.99:3002/play/a01q/index.m3u8
+
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/v-sport-extra-se.png" tvg-id="v-sport-extra-se",V Sport Extra (SE)
 
 #EXTINF:0 group-title="Спорт",PX Sports
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/zIYrbeX.png",TD Mas 2
+http://45.130.161.15:8000/play/a00l/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",El Canal del Fútbol (Ecuador)
 
@@ -919,6 +927,7 @@ https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-sports-br.png" tvg-id="São.Paulo/SP..Band.Sports.br",Band Sports (BR)
 http://187.5.18.102:8000/play/a03g
+#http://170.83.16.50/BAND_SPORTS/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sportv-br.png" tvg-id="São.Paulo/SP..SporTV.br",SporTV (BR)
 http://187.5.18.102:8000/play/a01b
@@ -928,6 +937,9 @@ http://187.5.18.102:8000/play/a01a
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sportv3-br.png" tvg-id="São.Paulo/SP..SporTV.3..br",SporTV 3 (BR)
 http://187.5.18.102:8000/play/a021
+
+#EXTINF:0 group-title="Спорт" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/philippines/premier-sports-ph.png" tvg-id="Premier.Sports.HD.ph",Premier Sports (PH)
+http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 # Ziggo
 
@@ -962,17 +974,15 @@ http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 http://102.129.186.182:81/inter/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/okko-football.png" tvg-id="okko-football",Футбол
-
-
 http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/6554/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/q-sport-ext.png" tvg-id="q-sport-ext",Q League
-http://ru1.plist.link:3355/RNaoWLSkV5b220075/index.m3u8?token=ktSlluyLH7abBHsNCf4k139WrsJg_LOf3EkShTHnxqlAUwQBubFz4V-gLou1ZSEf.zmeich
 
 #EXTINF:0 group-title="Футбол" tvg-logo="http://icon.ru-tv.site/icon/QFootball%20HD%20KZ.png",QFootball
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-sports.png" tvg-id="setanta-sports",Setanta Sports 1
-#http://ru1.plist.link:3355/RNaoWLSkV5b220072/index.m3u8?token=ktSlluyLH7abBHsNCf4k18fx5YjcbGrynDFVbIAnxNdcm3iHkZb07e1Wg5yal8r8.zmeich
+
+http://45.195.139.56:8000/playlist.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-prem-ua.png" tvg-id="setanta-prem-ua",Setanta Sports Premium
 http://ru1.plist.link:3355/RNaoWLSkV5b72122/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa3ydaeRGGDHjX6m22K1bTfYdByFivMHqPAqIr4k4VEop.zmeich
@@ -981,7 +991,6 @@ http://ru1.plist.link:3355/RNaoWLSkV5b72122/index.m3u8?token=nLVo5iYzf6PuKC_59pJ
 #http://ru1.plist.link:3355/RNaoWLSkV5b2146/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa3nTUajvBD3WDPAx27NuPQQKaHQgm0B2K0SEllR21p9C.zmeich
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-sports-plus.png" tvg-id="setanta-sports-plus",Setanta Sports+
-#http://ru1.plist.link:3355/RNaoWLSkV5b920073/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-RVJmC8aSJWGYetqhj1krlgkyjIUg0OAi7uinnFApz9.zmeich
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta-plus-ua.png" tvg-id="setanta-plus-ua",Setanta Sports+ Ukraine
 http://ru1.plist.link:3355/RNaoWLSkV5b4333/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa4nwfxG24sMVPN1Vv4R119DWKJ-cELPYF_E4S1PsMSWA.zmeich
@@ -1061,6 +1070,7 @@ http://187.5.18.102:8000/play/a041
 
 #EXTINF:0 group-title="Хоккей" tvg-logo="https://iptvx.one/picons/xokkejny.png" tvg-id="xokkejny",Хоккей ТВ
 http://ru1.plist.link:3355/RNaoWLSkV5b020063/index.m3u8?token=ktSlluyLH7abBHsNCf4k10bhKoSEm6gMyydHHQjYlUNz5DXjHxYqqLoI1DMd23qk.zmeich
+#http://ce97dd7a.amazzin.pw/iptv/8Q77ZPL94T3MA32EADN9V35E/10039/index.m3u8
 
 #EXTINF:0 group-title="Хоккей" tvg-logo="https://iptvx.one/picons/kxl.png" tvg-id="kxl",KHL
 #http://ru1.plist.link:3355/RNaoWLSkV5b0034/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_9GswedXhRs4Zy19pzWvdMQosyTXxm5f3511zKoOoaF.zmeich
