@@ -1392,6 +1392,7 @@ stream7.zivoli.it
 live.zoomnews.info
 stream.zrtk.ru
 sktv.mxnticek.eu
+s1.kinotusa.ru
 
 # --- blocked IPs ---
 4.59.210.197
@@ -1895,6 +1896,8 @@ sktv.mxnticek.eu
 
 178.172.178.35
 217.113.25.19
+190.234.242.218
+168.228.194.242
 
 # --- blocked URLs ---
 http://1tv41.icu:8080/8434692955/judgen64@yahoo.com/2210
@@ -2347,6 +2350,14 @@ http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 85.237.89.70:9590/uk-s/MTV-Music/
 85.237.89.70:9590/uk-s/Nickelodeon/
+85.237.89.70:9590/uk-s/MTV-Club/
+85.237.89.70:9590/uk-s/MTV-Classic/
+85.237.89.70:9590/uk-s/MTV-Live-HD/
+85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/
+85.237.89.70:9590/uk-s/Sky-Nature-HD/
+one.st23.lol/hls/discovery/
+one.st23.lol/hls/natgeo/
+one.st23.lol/hls/natgeowild/
 http://138.59.177.78:9999/play/a0fx/index.m3u8
 http://181.119.215.61:8000/play/a0gq/index.m3u8
 http://181.119.215.61:8000/play/a0gu/index.m3u8
@@ -2398,9 +2409,27 @@ https://dist7.tvmi.mt/eyj0exaioijkv1qilcjhbgcioijiuzi1nij9.eyjzdwiioju3mju4mzy2l
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 http://95.141.36.9:8080/stream/170/index.m3u8
-http://168.228.194.242:48002/play/a0of/index.m3u8
 http://185.63.52.103:8080/hls/passionelotto/1_2/index.m3u8
 
 
 http://91.205.196.18:8000/play/a029
 http://91.205.196.18:8000/play/a023
+http://91.205.196.18:8000/play/a03b
+
+
+# === auto-dead: добавлено m3u_checker.py (точное совпадение URL) ===
+# Добавлено проверкой. Строки без схемы — хосты целиком
+# (совпадение по подстроке), строки с http:// — точное
+# совпадение URL. Блок можно удалить целиком: чекер
+# просто проверит эти ссылки заново.
+
+# --- 2027-01-02 09:57 ---
+# отдельные ссылки (8):
+http://170.83.16.50/band_news/index.m3u8
+http://170.83.16.50/band_sports/index.m3u8
+http://170.83.16.50/history/index.m3u8
+http://170.83.16.50/record_news/index.m3u8
+http://170.83.16.50/sony_movies/index.m3u8
+http://190.60.44.98:9000/play/a00i/index.m3u8
+http://190.60.44.98:9000/play/a0vm/index.m3u8
+http://85.237.89.70:9590/uk-s/sky-history-hd/index.m3u8

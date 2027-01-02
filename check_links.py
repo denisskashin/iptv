@@ -30,7 +30,7 @@ import time
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 
 import m3u_checker as mc
 
@@ -41,6 +41,12 @@ CANARIES = ("https://www.google.com/generate_204", "https://github.com/", "https
 
 # HEAD часть серверов отвергает (403/404), хотя GET отдаёт поток. Проверяем только GET.
 mc._head_precheck = lambda *a, **k: None
+
+# Пробелы и кириллицу в адресе кодируем, иначе urllib падает с «invalid URL»,
+# не дойдя до сервера. Уже закодированное (%20) не трогаем, в отчёте адрес исходный.
+_orig_make_request = mc._make_request
+mc._make_request = lambda url, method: _orig_make_request(
+    quote(url, safe="%/:=&?~#+!$,;'@()*[]"), method)
 
 log = logging.getLogger("check_links")
 log.addHandler(logging.NullHandler())
