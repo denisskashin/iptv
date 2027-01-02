@@ -383,9 +383,6 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/orf-sport-plus.png" tvg-id="orf-sport-plus",ORF Sport+
 
-#EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sport-extra-ro.png" tvg-id="sport-extra-ro",Sport Extra
-http://91.235.165.117:8001/play/a087/index.m3u8
-
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/sportitalia-it.png" tvg-id="sportitalia-it",Sportitalia
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tnt-sports-prem-ar.png" tvg-id="tnt-sports-prem-ar",TNT Sports Premium (Argentina)
@@ -491,10 +488,6 @@ http://181.119.215.61:8000/play/a0kj/index.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/fubo-sports-network-us.png" tvg-id="fubo-sports-network-us",Fubo Sports Network
 
-#EXTINF:0 group-title="Спорт",Stadium
-https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
-#https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
-
 #EXTINF:0 group-title="Спорт",Pickleball Now
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 
@@ -508,14 +501,8 @@ https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tvp-sport.png" tvg-id="tvp-sport",TVP Sport
 
-#EXTINF:0 group-title="Спорт",NBC Sports
-https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-
 #EXTINF:0 group-title="Спорт",SKY SPORT LA LIGA
 http://177.10.184.60:8002/play/a01d/index.m3u8
-
-#EXTINF:0 group-title="Спорт" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D/3-1x1.png",World of Freesports
-https://s7host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config9/playlist.m3u8?ads.cdnhost=s7host5.localnow.api.cms.amdvids.com&ads.playbackid=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n4=content_name&ads.v4=EPG%20%7C%20World%20of%20Freesports&ads.n21=network_name&ads.v21=world-of-free-sports-international&ads.n22=cust_devicename&ads.v22=desktop_web&ads.n23=gpp_sid&ads.v23=&ads.n24=channel_genre&ads.v24=Sports&ads.n25=app_name&ads.v25=&ads.n26=channel_id&ads.v26=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n27=channel_rating&ads.v27=TV-PG&ads.n28=channel_language&ads.v28=en&ads.n29=channel_corp&ads.v29=Mainstream%20Media%20AG&ads.n30=channel_name&ads.v30=EPG%20%20World%20of%20Freesports&ads.n31=content_custom_1_param&ads.v31=0F08B6CD-FB0A-4FF0-8792-DE81A8AAF14D&ads.n32=device_make&ads.v32=&ads.n33=channel_company_id&ads.v33=AMDP500497&ads.n34=did&ads.v34=&ads.n35=channel_brand_id&ads.v35=AMDB013343&ads.n36=ua&ads.v36=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n37=h&ads.v37=1080&ads.n38=url&ads.v38=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n39=device_type&ads.v39=&ads.n40=content_livestream&ads.v40=1&ads.n41=content_provider&ads.v41=world-of-free-sports-international&ads.n42=channel_ext_id&ads.v42=&ads.n43=app_version&ads.v43=0.0.0&ads.n44=content_producer_name&ads.v44=Mainstream%20Media%20AG&ads.n45=content_custom_2_param&ads.v45=AMDB013343&ads.n46=ip&ads.v46=195.179.200.80&ads.n47=gpp&ads.v47=&ads.n48=pos&ads.v48=midroll&ads.n49=us_privacy&ads.v49=1YNY&ads.n50=app_store_url&ads.v50=&ads.n51=ifa_type&ads.v51=&ads.n52=dnt&ads.v52=&ads.n53=content_custom_3_param&ads.v53=channel&ads.n54=w&ads.v54=1920&ads.n55=channel_title&ads.v55=EPG%20%20World%20of%20Freesports&ads.n56=app_bundle&ads.v56=&ads.n57=device_model&ads.v57=&ads.n58=content_type&ads.v58=channel
 
 #EXTINF:0 group-title="Спорт" tvg-logo="https://iptvx.one/picons/tyc-sports-ar.png" tvg-id="tyc-sports-ar",TyC Sports
 
@@ -817,9 +804,6 @@ http://15.204.22.117/stream/837/index.m3u8
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/upltv.png" tvg-id="upltv",UPL.TV
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/setanta2-kz.png" tvg-id="setanta2-kz",Setanta Sports 2 KZ
-
-#EXTINF:0 group-title="Футбол",FUTV
-http://181.119.215.61:8000/play/a05f/index.m3u8
 
 #EXTINF:0 group-title="Футбол" tvg-logo="https://iptvx.one/picons/sky-sports-laliga-mx.png" tvg-id="sky-sports-laliga-mx",Sky Sports LaLiga
 http://181.119.215.61:8000/play/a07q/index.m3u8
